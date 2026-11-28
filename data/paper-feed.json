@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-28T10:38:18.979625+00:00",
+  "checkedAt": "2026-11-28T21:47:18.014790+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -26,6 +26,24 @@
       "link": "https://doi.org/10.1038/s41597-026-08457-9",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-11-28T10:38:18.979625+00:00"
+    },
+    {
+      "doi": "10.1038/s41538-026-01246-z",
+      "title": "Fermented Ophiocordyceps sinensis mycelial protein extract alleviates colitis via gut microbiota-associated cyclo-(L-Pro-L-Met) restoration and NFIC-dependent EMT suppression",
+      "authors": "Yue Chen, Qian Wang, Yifan Shi, Jinmao Chen, Lulu Wang, Jia Liu",
+      "journal": "npj Science of Food",
+      "published": "2026-11-28",
+      "year": "2026",
+      "tags": [
+        "Metabolomics",
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01246-z",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-11-28T21:47:18.014790+00:00"
     },
     {
       "doi": "10.1126/sciadv.aeh0765",
