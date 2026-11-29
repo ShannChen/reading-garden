@@ -1,12 +1,114 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-28T21:47:18.014790+00:00",
+  "checkedAt": "2026-11-29T10:39:25.334345+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41598-026-83134-w",
+      "title": "Multiomics analysis and experimental validation of LGALS3 positive macrophages promoting prostate cancer migration",
+      "authors": "Chongyu Zhao, Rong Fan, Yiqi Lai, Fan Wu, Guohao Wu, Xianshen Sha, Tungchiang Chen, Xuesong Li, Haoming Li, Caiyong Lai",
+      "journal": "Scientific Reports",
+      "published": "2026-11-29",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-83134-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-29T10:39:25.334345+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-82822-x",
+      "title": "Estimating the age of the donor from the bloodstain samples: an exploratory study using mass spectrometry-based proteomics",
+      "authors": "Feng Cheng, Zhenfang Dong, Zhiming Lu, Wanting Li",
+      "journal": "Scientific Reports",
+      "published": "2026-11-29",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-82822-x",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-29T10:39:25.334345+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-82399-5",
+      "title": "Comparative isolation workflows and proteomic/miRNA profiling of brain region-derived extracellular vesicle-enriched fractions reveal method-dependent variability",
+      "authors": "Monica Piemontese, Francesco Demetrio Lofaro, Francesca Beretti, Federica Silvestri, Marta Lovino, Anna Antoniou, Francesca Massenzio, Federica Boraldi, Tullia Maraldi, Antonietta Vilella",
+      "journal": "Scientific Reports",
+      "published": "2026-11-29",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-82399-5",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-29T10:39:25.334345+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-82366-0",
+      "title": "Gut microbiome variation in the sugarcane longhorn beetle Dorysthenes buqueti under different dietary and physiological conditions",
+      "authors": "Papitchaya Teawkul, Chadarat Jaidee, Weeraphorn Jira-anunkul",
+      "journal": "Scientific Reports",
+      "published": "2026-11-29",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-82366-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-29T10:39:25.334345+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-81857-4",
+      "title": "Mmp7 deficiency aggravates CCl₄-induced liver fibrosis in association with gut microbiota dysbiosis",
+      "authors": "Chunyan Zhang, Wei Liu, Yuanping Han, Huan Yang",
+      "journal": "Scientific Reports",
+      "published": "2026-11-29",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-81857-4",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-29T10:39:25.334345+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-80531-z",
+      "title": "Metabolomics-inspired LC-HRMS strategy reveals the diversity of nucleobase-diketopiperazine adducts synthesised by a highly promiscuous cytochrome P450, SfxB",
+      "authors": "Soumaya Najah, Laëtitia Caraty-Philippe, Isabelle Correia, Gilles Clodic, Emmanuelle Darbon, Hervé Leh, Lotfi Mellouli, Olivier Lequin, Pascal Belin, Jean-Luc Pernodet, Mireille Moutiez",
+      "journal": "Scientific Reports",
+      "published": "2026-11-29",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-80531-z",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-11-29T10:39:25.334345+00:00"
+    },
     {
       "doi": "10.1038/s41597-026-08457-9",
       "title": "Comprehensive Metabolomic and Proteomic Dataset on Gut Microbiota-Host Interactions in Anti-Aging",
@@ -12456,57 +12558,6 @@
         "metabolomics"
       ],
       "link": "https://doi.org/10.1021/acs.est.6c08766",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-69379-5",
-      "title": "Integrated multi-omics analysis identifies a senescence-associated myeloid transcriptional program in acute myocardial infarction",
-      "authors": "Tao Zhang, Zhijie Shan, Mei Wang, Jiabei Wu, Jiuxiu Hu, LeiLei Chen",
-      "journal": "Scientific Reports",
-      "published": "2026-08-30",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-69379-5",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-68854-3",
-      "title": "The impact of dietary fibres on gut microbiome of young children: insights from in vitro experiments and an observational cohort",
-      "authors": "Shaillay Kumar Dogra, Norbert Sprenger, Dantong Wang",
-      "journal": "Scientific Reports",
-      "published": "2026-08-30",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-68854-3",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-68589-1",
-      "title": "Proteomic analysis and exploratory immune cell deconvolution of murine colorectal and pancreatic tumors",
-      "authors": "Veronica Nordlund, Animesh Sharma, Robin Mjelle, Catharina de Lange Davies",
-      "journal": "Scientific Reports",
-      "published": "2026-08-30",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-68589-1",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
