@@ -1,12 +1,97 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-29T21:50:24.657676+00:00",
+  "checkedAt": "2026-11-30T11:53:18.377883+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41598-026-81090-z",
+      "title": "Ultrarare variants in genes involved in intestinal microbiota and permeability homeostasis in youth with developmental and neuropsychiatric deteriorations",
+      "authors": "Jennifer Frankovich, Robert A. Dubin, Chetna Natarajan, Noelle Schlenk, Erika Pedrosa, Erin Stolte, Nicole Rice, Anjana Soorajkumar, Dhanya Vettiatil, Peter J. van der Spek, Janet L. Cunningham, Herbert M. Lachman",
+      "journal": "Scientific Reports",
+      "published": "2026-11-30",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-81090-z",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-30T11:53:18.377883+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-78267-x",
+      "title": "Longitudinal changes in the oral microbiota composition and diversity from childhood to adolescence: the QUALITY cohort",
+      "authors": "Emma Blackburn, Thibault V. Varin, Belinda Nicolau, Soren Harnois-Leblanc, Andraea Van Hulst, Tracie A. Barnett, Vicky Drapeau, Misha Dolmatov, Andrea Benedetti, Yue Ying, André Marette, Mélanie Henderson",
+      "journal": "Scientific Reports",
+      "published": "2026-11-30",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-78267-x",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-30T11:53:18.377883+00:00"
+    },
+    {
+      "doi": "10.1038/s41597-026-08966-7",
+      "title": "A clinical urine metabolomics dataset for urological malignancies",
+      "authors": "Zhenkun Dong, Qiang Li, Xutong Qu, Zhaodu Liu, Fei Shi, Yan Li, Hui Chen, Yan Cui",
+      "journal": "Scientific Data",
+      "published": "2026-11-30",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41597-026-08966-7",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-30T11:53:18.377883+00:00"
+    },
+    {
+      "doi": "10.1038/s41577-026-01381-4",
+      "title": "IgA: guardian of both the microbiota and the epithelium",
+      "authors": "Lucy Bird",
+      "journal": "Nature Reviews Immunology",
+      "published": "2026-11-30",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41577-026-01381-4",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-30T11:53:18.377883+00:00"
+    },
+    {
+      "doi": "10.1038/s41556-026-02127-z",
+      "title": "MultiChat infers spatially resolved cell–cell communication from multiomics data",
+      "authors": "Caiwei Zhen, Dan Guo, Zhaoqi Liu, Qing Nie, Suoqin Jin, Lihua Zhang",
+      "journal": "Nature Cell Biology",
+      "published": "2026-11-30",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41556-026-02127-z",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-11-30T11:53:18.377883+00:00"
+    },
     {
       "doi": "10.1038/s41598-026-83134-w",
       "title": "Multiomics analysis and experimental validation of LGALS3 positive macrophages promoting prostate cancer migration",
@@ -11786,795 +11871,6 @@
         "proteomics"
       ],
       "link": "https://doi.org/10.1038/s41467-026-77426-y",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1016/j.xplc.2026.101941",
-      "title": "GENIUS-LLM: An evidence-traceable, gene-centered multi-omics inference framework for plant gene function analysis",
-      "authors": "Beizhuo Li, Jiaqi You, Jie Zheng, Xianda Zheng, Xianlong Zhang, Maojun Wang, Zeyu Zhang",
-      "journal": "Plant Communications",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1016/j.xplc.2026.101941",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1016/j.xgen.2026.101322",
-      "title": "Polygenic risk scores and plasma proteomics identify cancer-related proteins and trans-regulated protein networks",
-      "authors": "Diptavo Dutta, Jingning Zhang, Xinyu Guo, Rosamund Quint, Mary R. Rooney, Mitchell J. Machiela, Kevin M. Brown, Josef Coresh, Alexis J. Battle, Elizabeth A. Platz, Nilanjan Chatterjee",
-      "journal": "Cell Genomics",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1016/j.xgen.2026.101322",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.xcrm.2026.102974",
-      "title": "Global gut microbiome atlas identifies epidemiologic-stage-specific signatures in inflammatory bowel disease",
-      "authors": "Jinxia Zhai, Yingjie Li, Jiameng Liu, Xinyi Su, Runze Cui, Dianyu Zheng, Yuhan Sun, Jingsheng Yu, Cong Dai",
-      "journal": "Cell Reports Medicine",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.xcrm.2026.102974",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.tplants.2026.08.011",
-      "title": "Advances of N6-methyladenosine RNA methylation in tree species",
-      "authors": "Huihui Wang, Huiyuan Wang, Xiaoxia Jin, Yusen Wang, Liangzhen Zhao, Bochen Jiang, Lianfeng Gu",
-      "journal": "Trends in Plant Science",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Epitranscriptomics"
-      ],
-      "groups": [
-        "epitranscriptomics"
-      ],
-      "link": "https://doi.org/10.1016/j.tplants.2026.08.011",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1016/j.tim.2026.08.017",
-      "title": "Micronutrients, the gut microbiota, and infection susceptibility in infants",
-      "authors": "Miranda Y. Bate, Kelvin Mokaya Abuga, Jethro S. Johnson, Sarah H. Atkinson",
-      "journal": "Trends in Microbiology",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.tim.2026.08.017",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.tim.2026.08.013",
-      "title": "Molecular pathways linking the gut microbiome to antitumor immunity",
-      "authors": "Ximena Diaz-Olea, Amanda E. Ramer-Tait, Jonathan E. Cohen, Andrei Osterman, Zeev A. Ronai",
-      "journal": "Trends in Microbiology",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.tim.2026.08.013",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.tim.2026.08.008",
-      "title": "Methanogens: vital but threatened members of the human microbiome?",
-      "authors": "Anushka Subrahmanian, Anjali Patel, Liisa Veerus, Maria Gloria Dominguez-Bello, Martin J. Blaser",
-      "journal": "Trends in Microbiology",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.tim.2026.08.008",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.pt.2026.07.011",
-      "title": "The Giardia secretome disrupts gut microbiota biofilms",
-      "authors": "Andre G. Buret, Thibault Allain",
-      "journal": "Trends in Parasitology",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.pt.2026.07.011",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.oneear.2026.101842",
-      "title": "The human exposome: Enormous promise, complex challenges",
-      "authors": "",
-      "journal": "One Earth",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1016/j.oneear.2026.101842",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.oneear.2026.101841",
-      "title": "Charting the human exposome: Challenges for science, ethics, and governance",
-      "authors": "Roel Vermeulen, Lauren M. Petrick, Qian Di, Manuel Scimeca, Rita Bonfiglio, Evelyn Xiu Ling Loo, Huixing Lau, Adrià Sunyer-Caldú, Venkata Chari Shruti, Rémy Slama, Jose Guillermo Cedeno Laurent, Rebecca L. Nelson, Joseph Ali, Rima Habre",
-      "journal": "One Earth",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1016/j.oneear.2026.101841",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.oneear.2026.101840",
-      "title": "Q&A with Roel Vermeulen: The exposome, prevention, and environmental determinants of health",
-      "authors": "Roel Vermeulen",
-      "journal": "One Earth",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1016/j.oneear.2026.101840",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.oneear.2026.101830",
-      "title": "Exposome-wide association studies: A primer on design, analysis, interpretation, and application for exposomics research",
-      "authors": "Chirag J. Patel",
-      "journal": "One Earth",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1016/j.oneear.2026.101830",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.omtn.2026.102992",
-      "title": "Decoding preeclampsia: A fusion of multi-view machine learning and multi-omics to identify putative inflammation-related mechanisms",
-      "authors": "Yuting Guo, Yuchao Liang, Lingxuan Liu, Yan Zhou, Xiaoyan Yang, Xin Ming, Pengwei Hu, Jie Wu, Debang Li, Dongxia Hou, Shuqin Xia, Xiaohua Wang, Yongchun Zuo",
-      "journal": "Molecular Therapy Nucleic Acids",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1016/j.omtn.2026.102992",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1016/j.molmed.2026.02.002",
-      "title": "Harnessing the lung microbiome for precision management of fibrotic lung disease",
-      "authors": "Sylvie Leroy, Barnabé Roméo, Amine Belaid, Patrick Brest, Charles-Hugo Marquette, Valérie Vouret-Craviari, Véronique Hofman, Paul Hofman, Baharia Mograbi",
-      "journal": "Trends in Molecular Medicine",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.molmed.2026.02.002",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.medj.2026.101264",
-      "title": "Multiomics profiling of plasma reveals lipid-immune dysregulation and exosome remodeling in mpox and mpox-HIV co-infection",
-      "authors": "Siqi Yong, Jiaying Zhang, He Tian, Zehua Wang, Shaohua Zhang, Robin Barry Chan, Yingjuan Zhou, Guibin Wang, Lianchun Liang, Zhifeng Song, Jingwen Han, Gaofeng Ma, Sin Man Lam, Yingmei Feng, Guanghou Shui",
-      "journal": "Med",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1016/j.medj.2026.101264",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1016/j.it.2026.05.001",
-      "title": "T cell control of the intestinal barrier and gut microbiota during ageing",
-      "authors": "Manuel M. Gómez de las Heras, María Mittelbrunn",
-      "journal": "Trends in Immunology",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.it.2026.05.001",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117461",
-      "title": "Integrative proteomics defines FANCA as a multifunctional hub linking DNA repair to translation",
-      "authors": "Virgile Gibert, Frédérique Maczkowiak-Chartois, Benedetta Mancini, Emilie-Fleur Gautier, Johanna Bruce, Morgane Le Gall, Serge Urbach, Angelos Constantinou, Anne Helbling-Leclerc, Jihane Basbous, Filippo Rosselli",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117461",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117427",
-      "title": "Proteomic analyses of seasonal human respiratory viruses unravel changes related to antiviral, inflammatory, and cell death pathways",
-      "authors": "Júlia A. Cerato, M. Immanuel R. Madlangsakay, Rene P. Zahedi, Barbara N. Porto, Kevin M. Coombs",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117427",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117426",
-      "title": "Gut microbiome dysbiosis is associated with aldosterone overproduction in idiopathic hyperaldosteronism",
-      "authors": "Yuanliang Jiang, Qinglian Zeng, Linqiang Ma, Yifan He, Shuangshuang Zhu, Yunjie Xiong, Ying Jing, Qi Zhang, Shuangxin Qi, Jinbo Hu, Qifu Li, Shumin Yang",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117426",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117336",
-      "title": "Integrating proteomics and metabolomics to reveal MAT2A for metabolic reprogramming in non-small cell lung cancer cells",
-      "authors": "Yimin Chen, Yuxi Liu, Zhenyun Zhu, Anqi Ding, Yuying Suo, Cheng Wang, Xiongjun Wang, Hu Zhou, Qiyu Fang, Qian Liu",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Proteomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117336",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117276",
-      "title": "Miscompartmentalization of microbiota-derived TMAO is a reversible driver in autism spectrum disorder",
-      "authors": "Jean-Marie Launay, Nicolas Vodovar",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117276",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117260",
-      "title": "Comparative proteomic analysis of the composition of dECM and dECM-based inks compared to native tissues",
-      "authors": "Ainhoa Irastorza, Paula Vázquez-Aristizabal, Lore Zumeta-Olaskoaga, Maider Mateo-Abad, Pedro Guerrero, Koro de la Caba, Ander Izeta",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117260",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117254",
-      "title": "Intratumoral microbiota in the growth of CRC and lung cancer: Comprehensive insights from etiology to therapy",
-      "authors": "Yicheng Wang, Jixiang Li, Xuxu Du, Wutang Li, Dong Wang, Yuyuan Li",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117254",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117167",
-      "title": "Hashimoto’s thyroiditis influences tumor cell states and intratumoral microbiota in papillary thyroid carcinoma",
-      "authors": "Yue Che, Wei Kou, Lianghui Xu, Zhuoran Liu, Jie Kuang, Xi Cheng, Qiwu Zhao, Haoran Feng, Weihua Qiu",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117167",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117164",
-      "title": "Gut-microbiome composition, single nucleotide polymorphisms, and differentially expressed genes correlate with aggression in an ant",
-      "authors": "Patrick Krapf, Francesco Cicconardi, Martin Schilling, Gerhard P. Aigner, Thomas Klammsteiner, Manfred Ayasse, Wolfgang Arthofer, Alexander S. Mikheyev, Florian M. Steiner, Birgit C. Schlick-Steiner",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117164",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117101",
-      "title": "Integrated multiomics analysis reveals metabolic and microbiome alterations in Wilson disease",
-      "authors": "Edna Ripollés-Campos, Paula Hernández-Calderón, Martina Palomino-Schätzlein, Laura Jorge-Bueno, Ariadna Bono, Anna Miralpeix, Isabel Sastre-Bataller, Luis García-Villarreal, Antonio Tugores, Zoe Mariño, Marina Berenguer, Alfonso Benítez-Páez, Carmen Espinós",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome",
-        "Multiomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117101",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.isci.2026.117072",
-      "title": "Gut microbiota and uric acid excretion signaling in pathogenesis of hyperuricemia and acute gouty arthritis",
-      "authors": "Meiling Wang, Ruifang Yang, Honglin An, Bingyan Chen, Qianglong Chen, Zejun Chen, Mengyuan Li, Fan Yang, Yan Xiao, Peng Chen, Jiemei Guo, Youxin Su, Bin Huang",
-      "journal": "iScience",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.isci.2026.117072",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.cmet.2026.05.016",
-      "title": "Gut microbiota-derived lysine phenylacetylation impairs mitochondrial function and is alleviated by SIRT3",
-      "authors": "Wei Du, Jun-Yu Xu, Yufeng Li, Mingya Zhang, Yidan Huang, Shaoqian Zhao, Ying Zhou, Lei Zhao, Kexin Xu, Linhui Zhai, Wensi Zhao, Jia Liu, Jiahui Ni, Junxiao Dai, Tianxian Liu, Jie Hong, Haowen Jiang, Shuliang Zhao, Jian Zhang, Lu Zhou, Ji-Qiu Wang, Bin-Cheng Yin, Rui-Xin Liu, Jingya Li, Bang-Ce Ye, Minjia Tan",
-      "journal": "Cell Metabolism",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.cmet.2026.05.016",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.cmet.2026.04.016",
-      "title": "Hyocholic acids shape neonatal immune tolerance and microbiota assembly",
-      "authors": "Xiaojiao Zheng, Jieyi Wang, Yimin Sun, Huiheng Zhang, Yajun Tang, Junliang Kuang, Fuxin Jiao, Chuhui Zhou, Mengyu Xia, Jiaqin Ren, Yu Cai, Changliang Yao, Aihua Zhao, Chun Qu, Lu Liu, Yifan Yang, Qifei Guan, Rongzhen Jiang, Zhenxing Ren, Tianlu Chen, Mengci Li, Xixi Xia, Linyu Xia, Mingliang Zhao, Yang Li, Keke Ding, Zile Zhou, Yan Shi, Xinjian Wan, Beicheng Sun, Guoxiang Xie, Fei Gao, Jian Zhou, Cheng Hu, Yan He, Weiping Jia, Ri-hua Xie, Wei Jia",
-      "journal": "Cell Metabolism",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.cmet.2026.04.016",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.chom.2026.08.003",
-      "title": "Defined human Clostridia consortia reverse colitis via dual effects of tryptophan metabolites on microbiota and immunity",
-      "authors": "Akihiko Oka, Gerold Bongers, Yoshiyuki Mishima, Andrew J. Baltus, Simon M. Gray, Bo Liu, Jeremy W. Herzog, John R. Benedetto, Ting-Jia Fan, Jisun Jang, Muyiwa Awoniyi, Esmat Rousta, Ling-Yang Hao, Raad Z. Gharaibeh, Anthony A. Fodor, Toshifumi Ohkusa, Koji Atarashi, Shinji Fukuda, Kenya Honda, Lani R. San Mateo, R. Balfour Sartor",
-      "journal": "Cell Host & Microbe",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.chom.2026.08.003",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.chembiol.2026.05.012",
-      "title": "Quantitative profiling of RNA modifications enriched in non-membrane-bound cellular structures using APEX-RNA-MS",
-      "authors": "Kyung W. Seo, Dhruv Y. Dhingani, Ralph E. Kleiner",
-      "journal": "Cell Chemical Biology",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Epitranscriptomics"
-      ],
-      "groups": [
-        "epitranscriptomics"
-      ],
-      "link": "https://doi.org/10.1016/j.chembiol.2026.05.012",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1016/j.celrep.2026.117977",
-      "title": "Blautia wexlerae ameliorates ulcerative colitis via metabolic remodeling of the gut microbiota",
-      "authors": "Yang Chen, Binbin Long, Mengyuan Liu, Xinao Xu, Yang Mu, Mingye Peng, Junjun Gao, Chao Wang, Lusha Xia, Ran Wang, Mengzhou Zhou",
-      "journal": "Cell Reports",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.celrep.2026.117977",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.celrep.2026.117972",
-      "title": "Proteomic and metabolomic profiling depicts the functional landscape of the Medicago truncatula symbiosome",
-      "authors": "Jingxia Wu, Zihui Fan, Letao Yang, Jingfang Liu, Juan Tian, Xiaxia Zhang, Zhaosheng Kong",
-      "journal": "Cell Reports",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Proteomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1016/j.celrep.2026.117972",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.celrep.2026.117963",
-      "title": "Perifusate metabolomics interrogates nutrient exposure and oxidative stress response in kidney tubules",
-      "authors": "Vera C. Wulfmeyer, Marlon Gernemann, Xavier de la Rosa, Anders M. Kristensen, Peder Berg, Lingyun Xiong, Oliver Kretz, Imke A.K. Fiedler, Johannes Jaegers, Anja M. Billing, Nikolaj Bøgh, Johanna Hoyer-Allo, Franziska Grundmann, Volker Burst, Christoffer Laustsen, Ina M. Schiessl, Roman-Ulrich Müller, Fatih Demir, Markus M. Rinschen",
-      "journal": "Cell Reports",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.celrep.2026.117963",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.celrep.2026.117942",
-      "title": "Species and strain sharing in the vaginal microbiome of mothers and their adult daughters",
-      "authors": "Maria Pinedo-Bardales, Isabel Erreygers, Camille Nina Allonsius, Margo Hiel, Tom Eilers, Tim Van Rillaer, Thies Gehrmann, Sarah Ahannach, Jelle Dillen, Ilke De Boeck, Veronique Verhoeven, Sandra Van Puyvelde, Nicola Segata, Stijn Wittouck, Sarah Lebeer",
-      "journal": "Cell Reports",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.celrep.2026.117942",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.celrep.2026.117887",
-      "title": "16S ribosomal RNA modification drives transcript-specific translation efficiency",
-      "authors": "Zachory M. Park, Christina R. Savage, Amanda R. Decker-Farrell, Chin-Hsien Tai, Tapan K. Maity, Weiming Yang, Lisa M. Jenkins, Kumaran S. Ramamurthi",
-      "journal": "Cell Reports",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Epitranscriptomics"
-      ],
-      "groups": [
-        "epitranscriptomics"
-      ],
-      "link": "https://doi.org/10.1016/j.celrep.2026.117887",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1016/j.celrep.2026.117884",
-      "title": "Surface and global proteomics identify ROR2 and other proteins as potentially actionable immunotherapeutic targets in osteosarcoma",
-      "authors": "Brian Mooney, Xiaojie Chu, Gian Luca Negri, Michael M. Lizardo, Harley Song, Alison Marsh, Alberto Delaidelli, Yue Z. Huang, Melanie Rouleau, Sandra E. Spencer, Rawan Shraim, Amber K. Hamilton, Sruthi Magesh, Wendong Zhang, Yogesh Budhathoki, Matthew V. Cannon, Ryan Roberts, Richard Gorlick, Alejandro Sweet-Cordero, Sharon J. Diskin, John M. Maris, Wei Li, Gregg B. Morin, Poul H. Sorensen",
-      "journal": "Cell Reports",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1016/j.celrep.2026.117884",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.celrep.2026.117839",
-      "title": "Probiotic and postbiotic treatment improves coral health and promotes specific metabolic and microbiome changes in situ during a heatwave",
-      "authors": "Erika P. Santoro, Inês Raimundo, Laura Beenham, Neus Garcias-Bonet, Francisca C. García, Júnia Schultz, João Curdia, Chakkiath Paul Antony, Nathalia Delgadillo-Ordoñez, Upendra Singh, Alexandre S. Rosado, Mariusz Jaremko, Lukasz Jaremko, Raquel S. Peixoto",
-      "journal": "Cell Reports",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.celrep.2026.117839",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.cell.2026.09.013",
-      "title": "Gut microbiota primes stroke severity via the AHR in intestinal dendritic cells",
-      "authors": "Rosa Delgado Jiménez, Alexandria Ruggles, Mujeeb Adekunle Adedokun, Adam Sorbie, Diana Fink, Samuele Laudani, Alba Simats, Yufei He, Vanessa Pahl, Laura Díaz-Marugán, Morten Voss, Kartikeya Singh, Miquel Lledós, Olga Carofiglio, Philip Melton, Kelsey Pinkham, Alessio Ricci, Stefan Roth, Rebecca Sadler, Svetlina Khayat, Seyedeh Maryam Mousavi, Thanos Tsaktanis, Ann-Marie Tobinski, Carolin Walter, Caspar Ohnmacht, Jochen Huehn, Johannes Herkel, Antonella Carambia, Luisa Klotz, Mathias Gelderblom, Veit Rothhammer, Tommy Regen, Jürgen Bernhagen, Michael Gigl, Michael Zimmermann, Israel Fernandez-Cadenas, Lorenz Hirt, Michael Delacher, Arthur Liesz, Corinne Benakis",
-      "journal": "Cell",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.cell.2026.09.013",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.cell.2026.09.009",
-      "title": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort",
-      "authors": "Lu Yang, Vaidhvi Singh, Brent J. Gawey, Jason P. Sinnwell, Stephen Johnson, Elle C. Billings, Trena M. Van Gorp, Jonathan J. Harrington, Michael Q. Slama, Lisa M. Till, Manavjot Singh, Thoshik R. Samineni, Mojun Zhu, Krishna R. Kalari, Gianrico Farrugia, Jun Chen, Ruben A.T. Mars, Purna C. Kashyap",
-      "journal": "Cell",
-      "published": "2026-09",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.cell.2026.09.009",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-69416-3",
-      "title": "Combined hydrogen and oxygen therapy attenuates vascular cognitive impairment in rats via gut microbiota-derived SCFA-GPR41/PI3K/Akt/Nrf2 signaling",
-      "authors": "Xinle Fu, Mengzhuo Ma, Yujie Zhang, Yanzhuo Gao, Yuan Li, Jing Luan, Yingying Fan, Yifei Wang, Xiaoya Xue, Ling Ma, Yizhuo Liu, Hao Xu",
-      "journal": "Scientific Reports",
-      "published": "2026-08-31",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-69416-3",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-68895-8",
-      "title": "Integrated multi-omics reveals trehalose biosynthesis genes as potential targets for salt stress mitigation in soybean",
-      "authors": "Mahnoor Ilyas, Alvina Gul, Rabia Amir, Faiza Munir, Mustafeez Mujtaba Babar, Aysha Karim Kiani, Adil Hussain",
-      "journal": "Scientific Reports",
-      "published": "2026-08-31",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-68895-8",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-66920-4",
-      "title": "Metabolomic and microbiome analysis of Nanmas as a rare Yogurt‑like fermented dairy product with sourdough as a natural starter culture",
-      "authors": "Fatemeh Akbarnezhad, Amir Salari, Mohammad Mohsenzadeh, Abdollah Jamshidi",
-      "journal": "Scientific Reports",
-      "published": "2026-08-31",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-66920-4",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-66613-y",
-      "title": "Therapeutic effects of dendrimer-based Nano-Fluconazole/Nano-Chitosan in murine cutaneous leishmaniasis: lesion size reduction and mechanistic insights from NMR-based metabolomics",
-      "authors": "Homeyra Fadaei, Taher Elmi, Mohammad Taghi Goodarzi, Ali Kalantari Hesari",
-      "journal": "Scientific Reports",
-      "published": "2026-08-31",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-66613-y",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41538-026-01106-w",
-      "title": "Integrating microbiome, volatilome, sensory analysis, and temporal deep learning to model flavor formation in Fengxiang Taibai Baijiu",
-      "authors": "Xian Li, Tian Gao, Jiajun Shi, Qiliang Pan, Junhe Wang, Min Shen, Jiao Jiang, Yi Qin, Yanlin Liu, Dongqing Ye, Yuyang Song",
-      "journal": "npj Science of Food",
-      "published": "2026-08-31",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41538-026-01106-w",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c08766",
-      "title": "Seminal Plasma Metabolomics Reveals Potential Metabolic Pathways Linking Organophosphate Flame Retardant Exposure to Impaired Semen Quality",
-      "authors": "Guangtong Huang, Xiaoyuan Chen, Xia-Yuhui Wang, Jian Fang, Xinyu Tan, Yu Wu, Siyi Zhong, Jiehao Li, Yingjun Chen, Yajie Gong, Yongfeng Deng, Yichao Huang, Changjiang Liu, Pan Yang",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-08-31",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c08766",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
