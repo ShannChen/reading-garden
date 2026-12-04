@@ -1,12 +1,82 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T08:39:19.227752+00:00",
+  "checkedAt": "2026-12-04T22:03:20.624007+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s43856-026-02010-w",
+      "title": "Multi-omics-derived heart failure endotypes predict clinical heart failure progression",
+      "authors": "Ekaterina E. Esenkova, Thomas Koeck, Raissa Lerner, Dhanwin Baker, Felix S. Rausch, Katrin I. Bauer, Maximilian Nuber, Giorgio Valentini, Laura Bindila, Philipp S. Wild, Elena Casiraghi, Elisa Araldi",
+      "journal": "Communications Medicine",
+      "published": "2026-12-04",
+      "year": "2026",
+      "tags": [
+        "Proteomics",
+        "Multiomics"
+      ],
+      "groups": [
+        "proteomics",
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s43856-026-02010-w",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-04T22:03:20.624007+00:00"
+    },
+    {
+      "doi": "10.1038/s42003-026-11434-y",
+      "title": "NLRP6: immune system adaptor and master mediator of the microbiome",
+      "authors": "Matthew Toler, Christopher R. Lupfer",
+      "journal": "Communications Biology",
+      "published": "2026-12-04",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11434-y",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-04T22:03:20.624007+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-82258-3",
+      "title": "Integrating network toxicology, molecular dynamics simulation, and multi-omics analysis to explore the potential association between acetyl tributyl citrate and lung adenocarcinoma",
+      "authors": "Feiyue Zhang, Qi Zhang, Shuo Ma, Xinyu Zhang, Chaoqun Lian, Xiaojing Wang, Jing Zhang",
+      "journal": "Scientific Reports",
+      "published": "2026-12-04",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-82258-3",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-04T22:03:20.624007+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-81720-6",
+      "title": "Multi-omics identification of an RNA-binding protein–alternative splicing regulatory network in sepsis-induced intestinal dysfunction",
+      "authors": "Yi Wang, Lele Yin, Jingjie Wang, Qindan Qin, Chunbo Yang, Zhengkai Wang, Tao Ma, Xiangyou Yu, Zhihua Li",
+      "journal": "Scientific Reports",
+      "published": "2026-12-04",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-81720-6",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-04T22:03:20.624007+00:00"
+    },
     {
       "doi": "10.1038/s41598-026-80971-7",
       "title": "Comparative evaluation of saliva and blood multi-omics biomarkers for physical fitness prediction†",
@@ -23,6 +93,40 @@
       "link": "https://doi.org/10.1038/s41598-026-80971-7",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-04T08:39:19.227752+00:00"
+    },
+    {
+      "doi": "10.1038/s41592-026-03404-3",
+      "title": "Metabolomics at the single-cell level",
+      "authors": "Arunima Singh",
+      "journal": "Nature Methods",
+      "published": "2026-12-04",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41592-026-03404-3",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-04T22:03:20.624007+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-79736-7",
+      "title": "Microbiome-based assessment of pathogen diversity and ecological drivers in Asian longhorned ticks",
+      "authors": "Han-Zheng Mu, Mei-Qi Zhang, Pei-Jun Guo, Xiao-Fang Ma, Yong-Jian Ma, Ji-Min Sun, Jing Li, Xiao-Ai Zhang, Wei Liu",
+      "journal": "Nature Communications",
+      "published": "2026-12-04",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-79736-7",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-04T22:03:20.624007+00:00"
     },
     {
       "doi": "10.1038/s42003-026-11328-z",
