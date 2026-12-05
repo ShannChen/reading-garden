@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T10:54:37.033604+00:00",
+  "checkedAt": "2026-12-05T21:56:28.790640+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -25,6 +25,23 @@
       "firstSeen": "2026-12-05T10:54:37.033604+00:00"
     },
     {
+      "doi": "10.1038/s41598-026-82246-7",
+      "title": "Chronic psychosocial crowding stress induces anxiety-like behavior and alters gut microbiota composition in rats",
+      "authors": "Agnieszka Zelek-Molik, Małgorzata Ostrowska, Agnieszka Potasiewicz, Agnieszka Nikiforuk, Jacek Hajto, Marcin Piechota, Michał Korostyński, Grzegorz Kreiner, Jakub Fichna, Adam Waśko, Magdalena Polak-Berecka",
+      "journal": "Scientific Reports",
+      "published": "2026-12-05",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-82246-7",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-05T21:56:28.790640+00:00"
+    },
+    {
       "doi": "10.1038/s41598-026-81622-7",
       "title": "Perioperative urinary metabolomic alternative and its association with skeletal muscle wasting in cardiac valve surgery",
       "authors": "Chengyao Xu, Shidong Liu, Dan Guo, Haiyi He, Bing Song, Xin Xu",
@@ -40,6 +57,23 @@
       "link": "https://doi.org/10.1038/s41598-026-81622-7",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-05T10:54:37.033604+00:00"
+    },
+    {
+      "doi": "10.1038/s41597-026-08991-6",
+      "title": "The Age-Related Synaptic Proteomic and Phosphoproteomic Landscape of the Primate Brain",
+      "authors": "Zhifu Wang, Yaru Wang, Zicheng Ruan, Chunyu Chen, Kecheng Chen, Yanting Liu, Peisi Huang, Fei Zhang, Qintian Guo, Shihua Li, Xiao-Jiang Li, Weili Yang",
+      "journal": "Scientific Data",
+      "published": "2026-12-05",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41597-026-08991-6",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-05T21:56:28.790640+00:00"
     },
     {
       "doi": "10.1038/s43856-026-02010-w",
