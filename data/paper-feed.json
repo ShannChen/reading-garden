@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T21:56:28.790640+00:00",
+  "checkedAt": "2026-12-06T10:34:41.113092+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -12023,57 +12023,6 @@
         "metabolomics"
       ],
       "link": "https://doi.org/10.1021/acs.est.6c03586",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-70472-y",
-      "title": "Metabolomic analysis reveals that exogenous L-valine enhances saline-alkali tolerance in germinating adzuki bean (Vigna angularis)",
-      "authors": "Jieqi Wang, Dongqian Mu, Jinpeng Han, Lixin Mu, Zhijie Sun, Yonghe Qu, Haonan Yuan, Wenkai Fan, Jidao Du",
-      "journal": "Scientific Reports",
-      "published": "2026-09-06",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-70472-y",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-70149-6",
-      "title": "Proteomic analysis of aqueous humor from patients with Fuchs endothelial corneal dystrophy reveals downregulated expression of HSP60",
-      "authors": "Sofia Fallo, Betzabeth Peirera-Herrera, Yexin Ye, Ronny Mohren, Ruben Jacobs, Michiel Vandenbosch, Kim Freulings, Berta Cillero-Pastor, Mor M. Dickman, Vanessa L. S. LaPointe",
-      "journal": "Scientific Reports",
-      "published": "2026-09-06",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-70149-6",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-70106-3",
-      "title": "Plasma proteomic profiling of septic shock and acute pancreatitis identifies shared signatures and disease-specific pathways",
-      "authors": "Jon Wallner, Asanda Mazubane, Jaap van der Heijden, Egor Vorontsov, Marko Sallisalmi, Michael Marks-Hultström, Jyrki Tenhunen, Annelie Barrueta Tenhunen",
-      "journal": "Scientific Reports",
-      "published": "2026-09-06",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-70106-3",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
