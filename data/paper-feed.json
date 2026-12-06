@@ -1,12 +1,29 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T10:34:41.113092+00:00",
+  "checkedAt": "2026-12-06T21:57:32.286571+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41538-026-01279-4",
+      "title": "Antidiabetic and antioxidant potential of Oenocarpus bataua Mart: a metabolomic and in silico study",
+      "authors": "Noroska G. S. Mogollón, Karel Diéguez-Santana, Carlos Méndez-Durazno, Thomas Garzón, Jefferson Pastuña-Fasso, Roberth Reyes, Katterine Olalla-Tacuri, José R. Almeida, Melanie Ochoa-Ocampo, Pablo Cisneros-Pérez, Patricio J. Espinoza-Montero",
+      "journal": "npj Science of Food",
+      "published": "2026-12-06",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01279-4",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-06T21:57:32.286571+00:00"
+    },
     {
       "doi": "10.1038/s41698-026-01805-3",
       "title": "The SNV signature and longitudinal gut microbiome dynamics are relevant to the immunotherapy response of pan-cancer patients",
