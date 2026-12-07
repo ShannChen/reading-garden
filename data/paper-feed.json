@@ -1,12 +1,80 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T21:57:32.286571+00:00",
+  "checkedAt": "2026-12-07T11:45:44.129021+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s43587-026-01267-z",
+      "title": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
+      "authors": "Zhibo Wang, Wenwen Li, Wei Wang, Dandan Sheng, Shiyuan Wang, Yang Song, Yan Li, for the Alzheimer’s Disease Neuroimaging Initiative, Erin Drake, Jianping Jia",
+      "journal": "Nature Aging",
+      "published": "2026-12-07",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s43587-026-01267-z",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-07T11:45:44.129021+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-79525-8",
+      "title": "Age-related variations in gut microbiome composition among healthy adults and elderly individuals residing in Bengaluru, India",
+      "authors": "Varalaxmi B A, Pavithra N, Poornima Devkumar, M. Rajeswari, Santhosh N. Hegde, Sivaranjini S, Gurmeet Singh, Ayako Yachie, Renuka Manchiraju, Bipin Pradeep Kumar, Samik Ghosh",
+      "journal": "Scientific Reports",
+      "published": "2026-12-07",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-79525-8",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-07T11:45:44.129021+00:00"
+    },
+    {
+      "doi": "10.1038/s41592-026-03365-7",
+      "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing",
+      "authors": "Chuan-Hui Wang, Chong Teng, Junwei Lucas Bao, Huiqing Zhou",
+      "journal": "Nature Methods",
+      "published": "2026-12-07",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1038/s41592-026-03365-7",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-07T11:45:44.129021+00:00"
+    },
+    {
+      "doi": "10.1038/s41522-026-01209-y",
+      "title": "Bifidobacterium depletion: core gut microbiome signatures of primary paediatric intussusception across Mastadenovirus detection strata",
+      "authors": "Min Yang, Jiaman Zhao, Luhan Wang, Xianfeng Rao, Anqi Huang, Peijian Zhang, Yujun Guo, Shengbo Sun, Zhaohua Zhong, Xianjun Rao, Shouxing Duan, Qingbo Cui",
+      "journal": "npj Biofilms and Microbiomes",
+      "published": "2026-12-07",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41522-026-01209-y",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-07T11:45:44.129021+00:00"
+    },
     {
       "doi": "10.1038/s41538-026-01279-4",
       "title": "Antidiabetic and antioxidant potential of Oenocarpus bataua Mart: a metabolomic and in silico study",
@@ -11869,178 +11937,6 @@
       ],
       "link": "https://doi.org/10.1038/s41467-026-77499-9",
       "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-68614-3",
-      "title": "A genome-wide association study based on plasma high-throughput untargeted metabolomic profiles expands the number of genetically influenced metabolites in pigs",
-      "authors": "Samuele Bovo, Matteo Bolner, Giuseppina Schiavo, Francesca Bertolini, Maurizio Gallo, Luca Fontanesi",
-      "journal": "Scientific Reports",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-68614-3",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-68590-8",
-      "title": "Role of lactylation-related genes in heatstroke-induced ventricular arrhythmias by integrated transcriptomic and proteomic analysis and experimental validation",
-      "authors": "Liao Xu, Xiaoyan Wang, Xiaoqi Li, Amanna Halike, Na Yang, Qin Wang, Ling Zhang, Baopeng Tang",
-      "journal": "Scientific Reports",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-68590-8",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-55229-x",
-      "title": "Coral metabolomic diversity is associated with restoration success",
-      "authors": "Catherine Raker, Manuel Olmeda-Saldaña, Brian E. Sedio, Carlos Prada",
-      "journal": "Scientific Reports",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-55229-x",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-025-09867-2",
-      "title": "Comparative analysis of the gut microbiota of the wild nile tilapia (Oreochromis niloticus) across the seven reservoirs in Sri Lanka",
-      "authors": "W. M. Lakshani Anuradha Wanasinghe, Siliang Yuan, M. N. M. Fouzi, L. G. Sampath Lokugalappatti, Dongru Qiu",
-      "journal": "Scientific Reports",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-025-09867-2",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41588-026-02741-5",
-      "title": "Multiancestry genome-wide association and multiomics analyses elucidate spatiocellular features of multiple sclerosis genetics",
-      "authors": "Rintaro Fujimoto, Kotaro Ogawa, Shinichi Namba, Yosuke Ogawa, Ryuya Edahiro, Kyuto Sonehara, Shiori Tagawa, Mitsuru Watanabe, Tomohiro Yata, Yuya Shirai, Yuji Yamamoto, Go Sato, Chifune Kai, Tatsuhiko Naito, Akiko Hosokawa, Mamoru Yamamoto, Japan MS/NMOSD Biobank, the BioBank Japan Project, Koichi Matsuda, Fumitaka Shimizu, Makoto Kinoshita, Masahito Mihara, Masayuki Nakamori, Yuko Shimizu, Izumi Kawachi, Katsuichi Miyamoto, Masaaki Niino, Atsushi Kumanogoh, Yuji Nakatsuji, Takuya Matsushita, Hideki Mochizuki, Jun-ichi Kira, Tatsusada Okuno, Noriko Isobe, Yukinori Okada",
-      "journal": "Nature Genetics",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41588-026-02741-5",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41587-026-03286-y",
-      "title": "Integration of proteomic aging clocks in a phase 2a clinical trial supports simultaneous geroprotective assessment",
-      "authors": "Alex Zhavoronkov, Fedor Galkin, Shan Chen, Feng Ren, Alex Aliper, Mikhail Durymanov, Denis Sidorenko, Hui Cui, Jing-Dong J. Han, Hao Xu, Xiaodong Liu, Zuojun Xu, Christoph Kuppe, M. Austin Argentieri, Kejun Ying, Ludger J. E. Goeminne, Mahdi Moqri, Alexander Tyshkovskiy, Vadim N. Gladyshev",
-      "journal": "Nature Biotechnology",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41587-026-03286-y",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41538-026-01139-1",
-      "title": "Flavor quality evaluation and discrimination of regional tea (Camellia sinensis L.) based on metabolomics, volatileomics, and machine learning",
-      "authors": "Chenyang Ma, Fang Dong, Zhitong Zhu, Jingyuan Li, Wenjie Yu, Qifang Sun, Qiang Zheng, Yuyang Guo, Yinfeng Zhao, Qiming Zhu, Haidong Yang, Quanquan Liu, Jie Zhu, Liping Luo",
-      "journal": "npj Science of Food",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41538-026-01139-1",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41531-026-01538-x",
-      "title": "Integrated microRNA–protein plasma biomarkers improve discrimination of multiple system atrophy from Parkinson’s disease",
-      "authors": "Hsiang-Hsuan Lin-Wang, Yi-Tzang Tsai, Jing-Wen Huang, Ming-Che Kuo, Yung-Tsai Chu, Chia-Chen Lu, Yan-Hong Chen, Frederick Kin Hing Phoa, Pin-Jui Kung, Elisha Wei-Chun Ho, Charles Pin-Kuang Lai, Chien-Tai Hong, Seong Wook Yang, Chai-Ching Wu, Koji Ueda, Takahiro Ochiya, Ruey-Meei Wu, Shau-Ping Lin",
-      "journal": "npj Parkinson's Disease",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41531-026-01538-x",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c10462",
-      "title": "Mass Spectrometry-Based Exposomics Is Not Metabolomics by Another Name",
-      "authors": "Peng Gao",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Exposomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c10462",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c03586",
-      "title": "Black Soldier Fly Gut Microbiota as a Green Alternative to Chemical Fungicides: Broad-Spectrum Biocontrol and Implications for Reducing Fungicide Environmental Loading",
-      "authors": "Yudong Ren, Wencheng Liu, Yang Xi, Kai Shao, Chunling Wang, Xuejie Shen, Jian Lv, Zehui Li, Yingnan Hou, Yongping Huang",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-09-07",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c03586",
-      "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
