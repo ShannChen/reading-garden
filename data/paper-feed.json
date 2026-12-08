@@ -1,12 +1,29 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T11:45:44.129021+00:00",
+  "checkedAt": "2026-12-08T03:38:52.896291+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s42003-026-11363-w",
+      "title": "Comprehensive multi-omics profiling of a healthy human cohort",
+      "authors": "Casper de Visser, Anna Niehues, Lukáš Najdekr, Reka Toth, Petr V. Nazarov, Jana Vrbková, Jarmila Stanková, Sara Ekberg, Elisa Conde Moreno, Bishwa Ghimire, Bhagwan Yadav, Pirkko Mattila, Maija Puhka, Val F. Lanza, Jolein Gloerich, Purva Kulkarni, Hans Wessels, Udo Engelke, Emanuela Oldoni, Toni Andreu, Gary Saunders, Arnaud Muller, Michaela Bendová, Zuzana Rozankova, Petr Dzubak, Petr Pavlis, Bronislav Siska, Aikaterini Spantidaki, Daniël Beisly, Josef Srovnal, Viktorie Moravíková, Petr Šesták, Matěj Gazdarica, Andreas Scherer, M. Laura Garcia Bermejo, Jessica Nordlund, Alain J. van Gool, Marián Hajdúch, Peter A. C. ’t Hoen",
+      "journal": "Communications Biology",
+      "published": "2026-12-08",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11363-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T03:38:52.896291+00:00"
+    },
     {
       "doi": "10.1038/s43587-026-01267-z",
       "title": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
@@ -23,6 +40,23 @@
       "link": "https://doi.org/10.1038/s43587-026-01267-z",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-07T11:45:44.129021+00:00"
+    },
+    {
+      "doi": "10.1038/s42003-026-11480-6",
+      "title": "Gut microbiota-derived bile acids modulate adaptive thermogenesis during sleep deprivation",
+      "authors": "Xinran Gao, Yuning Ru, Tong Wang, Tianshu Zheng, Desheng Zou, Fuyu Shi, Mingxue Ran, Yunhui Luo, Dehua Wang",
+      "journal": "Communications Biology",
+      "published": "2026-12-07",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11480-6",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T03:38:52.896291+00:00"
     },
     {
       "doi": "10.1038/s41598-026-79525-8",
@@ -57,6 +91,23 @@
       "link": "https://doi.org/10.1038/s41592-026-03365-7",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-07T11:45:44.129021+00:00"
+    },
+    {
+      "doi": "10.1038/s41568-026-01011-0",
+      "title": "Decoding cancer cell states with single-cell multiomics",
+      "authors": "Victoire Guéroult",
+      "journal": "Nature Reviews Cancer",
+      "published": "2026-12-07",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41568-026-01011-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T03:38:52.896291+00:00"
     },
     {
       "doi": "10.1038/s41522-026-01209-y",
@@ -624,6 +675,23 @@
       "firstSeen": "2026-12-04T08:39:19.227752+00:00"
     },
     {
+      "doi": "10.1016/j.molcel.2026.11.013",
+      "title": "Unfolded proteins drive m6A-dependent paraspeckle collapse to facilitate RNA export",
+      "authors": "Xiang Sun, Jingwen Shao, Zehong Wu, Xiaojun Ma, Zhijun Ren, Xi Wan, Xiang Huang, Wenbing Guo, Yan Chen, Wenrui Jiang, Zhengyin Wang, Qingping Jiang, Song Gao, Yixian Cun, Jinkai Wang",
+      "journal": "Molecular Cell",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1016/j.molcel.2026.11.013",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T03:38:52.896291+00:00"
+    },
+    {
       "doi": "10.1016/j.molcel.2026.11.006",
       "title": "RBM33 is a unique m6A RNA-binding protein that regulates ALKBH5 demethylase activity and substrate selectivity",
       "authors": "Fang Yu, Allen C. Zhu, Shun Liu, Boyang Gao, Yuzhi Wang, Nelli Khudaverdyan, Chunjie Yu, Qiong Wu, Yunhan Jiang, Jikui Song, Lingtao Jin, Chuan He, Zhijian Qian",
@@ -862,6 +930,23 @@
       "link": "https://doi.org/10.1016/j.cmet.2026.10.014",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-11-17T22:29:18.195868+00:00"
+    },
+    {
+      "doi": "10.1016/j.celrep.2026.118425",
+      "title": "A microbiome-bile acid lever for resilient metabolic aging",
+      "authors": "Mingliang Zhao, Wei Jia",
+      "journal": "Cell Reports",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.celrep.2026.118425",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T03:38:52.896291+00:00"
     },
     {
       "doi": "10.1016/j.celrep.2026.118408",
@@ -11792,151 +11877,6 @@
       ],
       "link": "https://doi.org/10.1038/s41467-026-76474-8",
       "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s43856-026-01879-x",
-      "title": "Multi-omic profiling reveals antibody-drug conjugate targetability in ovarian cancer",
-      "authors": "Elsi Pöllänen, Taru A. Muranen, Alexandra Lahtinen, Kaiyang Zhang, Daria Afenteva, Anna Pirttikoski, Susanna Holmström, Yilin Li, Kari Lavikka, Jaana Oikkonen, Jenni Söderlund, Johanna Hynninen, Anni Virtanen, Sampsa Hautaniemi",
-      "journal": "Communications Medicine",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s43856-026-01879-x",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-70293-z",
-      "title": "Integrative multi-omics analysis reveals lipid/metabolite dysregulation and temporal decoupling in disease progression",
-      "authors": "Uchenna Alex Anyaegbunam, Vincent ten Cate, Katrin Bauer, Thierry Schmidlin, Ute Distler, Stefan Tenzer, Elisa Araldi, Laura Bindila, Philipp Wild, Miguel A. Andrade-Navarro",
-      "journal": "Scientific Reports",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Proteomics",
-        "Multiomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "proteomics",
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-70293-z",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-69673-2",
-      "title": "Pulmonary microbiome analysis and screening of prognostic markers in severe viral pneumonia",
-      "authors": "Xuefei Chang, Baoyi Liu, Peng Zhang, Jing Huang, Yaofeng Zhi, Minxian Li, Yulan Chen, Wenjie Lu, Qiujuan Feng, Huiqiang Liang, Huiling Zhou, Wanxian Guan, Zhenping Chen, Liping Liang, Xin Zhang, Yuanhao Liang, Yanming Huang",
-      "journal": "Scientific Reports",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-69673-2",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-69265-0",
-      "title": "Proteomic and methylation profiles of liquid biopsies in early and advanced rheumatoid arthritis",
-      "authors": "Marzena Ciechomska, Michal Draminski, Leszek Roszkowski, Tomasz Burakowski, Dominik Cysewski, Michal J. Dabrowski",
-      "journal": "Scientific Reports",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-69265-0",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41597-026-08257-1",
-      "title": "Proteomic profiling of cortex and spinal cord in Tau-P301L transgenic cynomolgus macaques",
-      "authors": "Weien Liang, Bofeng Han, Liyan Wu, Chengxi Wei, Xudong Zhang, Jiawei Li, Danyi Chen, Weijie Ouyang, Yan Chen, Shihua Li, Zhuchi Tu",
-      "journal": "Scientific Data",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41597-026-08257-1",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41579-026-01363-2",
-      "title": "Prioritizing soil microbiome management and microbial restoration in low-income settings",
-      "authors": "Olubukola Oluranti Babalola, Okainemen Godfrey Oribhabor",
-      "journal": "Nature Reviews Microbiology",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41579-026-01363-2",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-77539-4",
-      "title": "Integrating multi-omics technologies to decipher microbiome functions",
-      "authors": "Tim Van Den Bossche, Eunice Adeline Lazau, Velma T. E. Aho, J. Alfredo Blakeley-Ruiz, Maximilian Wolf, Benoit Josef Kunath, Luis E. Valentin-Alvarado, Patrick Hellwig, Pieter Verschaffelt, Andrew T. Rajczewski, Jannie. G. E. Henderickx, Tomi Suomi, Feng Xian, Shruti Shah, Lennart Martens, Dirk Benndorf, Samir R. Damare, Bastiaan Willem Haak, Sven-Bastiaan Haange, Paul D. Piehowski, Anne Kupczok, Daniel Figeys, Bart Mesuere, Magnus Palmblad, Robert L. Hettich, Laura L. Elo, Juan Antonio Vizcaíno, Neha Garg, Zhong Wang, Muzaffer Arıkan, Lee Ann McCue, Timothy J. Griffin, Laure-Alix Clerbaux, Robert Heyer, Marnix H. Medema, Sabine Matallana-Surget, David Gomez-Varela, Thilo Muth, Bree Tillett, Jean Armengaud, Robert D. Finn, Paul Wilmes, J. Gregory Caporaso, Lucia Grenga, Pratik Dilip Jagtap",
-      "journal": "Nature Communications",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Microbiome",
-        "Proteomics",
-        "Multiomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "proteomics",
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-77539-4",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-77499-9",
-      "title": "Gut microbiota composition outperforms chronological age in predicting systemic inflammation and incident disease risk",
-      "authors": "Carsten Eriksen, Ioanna Chatzigiannidou, Rasmus Kaae Dehli, Pi Lærke Johansen, Thomas Meinertz Dantoft, Oluf Pedersen, Torben Hansen, Allan Linneberg, Tine Jess, Kristine Højgaard Allin, Torben Jørgensen, Karsten Kristiansen, Susanne Brix",
-      "journal": "Nature Communications",
-      "published": "2026-09-08",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-77499-9",
-      "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
