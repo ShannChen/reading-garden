@@ -1,12 +1,29 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T03:38:52.896291+00:00",
+  "checkedAt": "2026-12-08T20:35:33.764433+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s43587-026-01305-w",
+      "title": "Proteomic signatures offer scalable assessment of insulin resistance and cardiometabolic risk",
+      "authors": "Yahyah Aman",
+      "journal": "Nature Aging",
+      "published": "2026-12-08",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s43587-026-01305-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T20:35:33.764433+00:00"
+    },
     {
       "doi": "10.1038/s42003-026-11363-w",
       "title": "Comprehensive multi-omics profiling of a healthy human cohort",
@@ -23,6 +40,57 @@
       "link": "https://doi.org/10.1038/s42003-026-11363-w",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-08T03:38:52.896291+00:00"
+    },
+    {
+      "doi": "10.1038/s42003-026-11088-w",
+      "title": "Age- and sex-dependence of associations between the human gut microbiome and kidney function",
+      "authors": "Jiqiu Wu, Jiafei Wu, Sergio Andreu-Sánchez, Rinse K. Weersma, Alexandra Zhernakova, Nine V.A.M. Knoers, Jingyuan Fu, Daoming Wang",
+      "journal": "Communications Biology",
+      "published": "2026-12-08",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11088-w",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-08T20:35:33.764433+00:00"
+    },
+    {
+      "doi": "10.1038/s41583-026-01106-5",
+      "title": "Body–brain communication across the microbiota–gut–brain axis",
+      "authors": "Siddarth Venkatesh, Nathaniel L. Ritz, Gerard Clarke, John F. Cryan",
+      "journal": "Nature Reviews Neuroscience",
+      "published": "2026-12-08",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41583-026-01106-5",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T20:35:33.764433+00:00"
+    },
+    {
+      "doi": "10.1021/acs.est.6c12776",
+      "title": "Non-Negligible Contribution of Anammox in the Aerobic Zone of the Anaerobic/Aerobic/Anoxic (AOA) Process for Ultrahigh Nitrogen Removal from Real Municipal Wastewater",
+      "authors": "Chengkun Kao, Liang Zhang, Jinjin Liu, Xiyao Li, Qiong zhang, Wenyu Li, Yingtong Chen, Yongzhen Peng",
+      "journal": "Environmental Science & Technology",
+      "published": "2026-12-08",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1021/acs.est.6c12776",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-08T20:35:33.764433+00:00"
     },
     {
       "doi": "10.1038/s43587-026-01267-z",
@@ -864,6 +932,23 @@
       "firstSeen": "2026-12-01T04:46:44.769970+00:00"
     },
     {
+      "doi": "10.1016/j.immuni.2026.09.026",
+      "title": "A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease",
+      "authors": "Thomas K. Pedersen, Tanvi Jain, Åsa Segerstolpe, Crystal Lin, Angela R. Shih, Luezhen Yuan, Orr Ashenberg, Marco E. Kaper, Shaina W. Twardus, Rocco Ricciardi, Helena Lau, James J. Moon, Susanne Brix, Ramnik J. Xavier, Daniel B. Graham",
+      "journal": "Immunity",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.immuni.2026.09.026",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-10-26T23:56:32.606481+00:00"
+    },
+    {
       "doi": "10.1016/j.heliyon.2026.e45849",
       "title": "Gut microbiota dysbiosis: Role in the pathogenesis and treatment of inflammatory bowel diseases",
       "authors": "Fatemeh Yeganeh Sefidan, Mehrdad Asadi, Rasoul Hosseinpur, Yalda Mohammadzadeh-Asl, Javad Nezhadi, Roghayeh Nouri",
@@ -930,6 +1015,23 @@
       "link": "https://doi.org/10.1016/j.cmet.2026.10.014",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-11-17T22:29:18.195868+00:00"
+    },
+    {
+      "doi": "10.1016/j.celrep.2026.118443",
+      "title": "Early host-virus RNA interactions reveal SPEN-driven m6A regulation as a major determinant of henipavirus infection",
+      "authors": "Andrea Ascura, Stephen Clarke, Declan D. Pigeaud, Moushimi Amaya, Jackson B. Trotman, Andrew F. Livingston, Sander Haigh, Morad C. Malek, Ashton Lilly, Christopher C. Broder, J. Mauro Calabrese, Thomas W. Geisbert, Manuel Ascano",
+      "journal": "Cell Reports",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1016/j.celrep.2026.118443",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-08T20:35:33.764433+00:00"
     },
     {
       "doi": "10.1016/j.celrep.2026.118425",
@@ -1982,23 +2084,6 @@
       "firstSeen": "2026-11-20T21:52:23.177762+00:00"
     },
     {
-      "doi": "10.1021/acs.est.6c15788",
-      "title": "Distinct Phyllosphere Microbiome-Linked Stress Pathways of Conventional and Biodegradable Plastics in Vallisneria natans",
-      "authors": "Beibei Hao, Xiaoke Zhang, Yujing Han, Bin He, Haoping Wu",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-11-20",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c15788",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-11-20T10:10:22.322571+00:00"
-    },
-    {
       "doi": "10.1038/s43856-026-02009-3",
       "title": "Metabolic and gut microbiome responses to personalized nutrition during metformin therapy in prediabetes and early‑stage type 2 diabetes: a randomized clinical trial",
       "authors": "Zehra I. Uluturk, Anastasia Godneva, Sienna Walsh, Mallory Ledger, Eliza Chalmers, Jennifer R. Snaith, Tien-Ming Hng, Renee Richens, Krisztina Toth, Jennifer Evans, Jian Tan, Laurence Macia, Mark Danta, Eran Elinav, Eran Segal, Jerry R. Greenfield, Dorit Samocha-Bonet",
@@ -2120,6 +2205,23 @@
       "link": "https://doi.org/10.1038/s41467-026-79487-5",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-11-19T22:17:19.521666+00:00"
+    },
+    {
+      "doi": "10.1021/acs.est.6c15788",
+      "title": "Distinct Phyllosphere Microbiome-Linked Stress Pathways of Conventional and Biodegradable Plastics in Vallisneria natans",
+      "authors": "Beibei Hao, Xiaoke Zhang, Yujing Han, Bin He, Haoping Wu",
+      "journal": "Environmental Science & Technology",
+      "published": "2026-11-19",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1021/acs.est.6c15788",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-11-20T10:10:22.322571+00:00"
     },
     {
       "doi": "10.1038/s41698-026-01789-0",
@@ -9065,23 +9167,6 @@
       "link": "https://doi.org/10.1016/j.isci.2026.117043",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:57:24.148531+00:00"
-    },
-    {
-      "doi": "10.1016/j.immuni.2026.09.026",
-      "title": "A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease",
-      "authors": "Thomas K. Pedersen, Tanvi Jain, Åsa Segerstolpe, Crystal Lin, Angela R. Shih, Luezhen Yuan, Orr Ashenberg, Marco E. Kaper, Shaina W. Twardus, Rocco Ricciardi, Helena Lau, James J. Moon, Susanne Brix, Ramnik J. Xavier, Daniel B. Graham",
-      "journal": "Immunity",
-      "published": "2026-10",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.immuni.2026.09.026",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-26T23:56:32.606481+00:00"
     },
     {
       "doi": "10.1016/j.cub.2026.09.003",
