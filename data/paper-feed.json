@@ -1,12 +1,131 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T08:53:56.565097+00:00",
+  "checkedAt": "2026-12-11T07:10:59.153414+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41598-026-83284-x",
+      "title": "Comparison and characterization of the bacterial microbiota of wild Pecari tajacu and Didelphis marsupialis from the rainforest",
+      "authors": "Jesús Rojas Jaimes, Benoit Diringer, Ricardo David Avellán-Llaguno, Luis Castañeda Pelaez",
+      "journal": "Scientific Reports",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-83284-x",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
+    {
+      "doi": "10.1038/s41597-026-08777-w",
+      "title": "Proteomic dataset of male and female rat cardiomyocytes exposed to the cardiotoxic anthracycline doxorubicin",
+      "authors": "Sanela Dozic, Michael G. Leeming, Keshava K. Datta, Hitesh Kore, Erin J. Howden, Benjamin L. Parker, Lea M. D. Delbridge, Kate L. Weeks",
+      "journal": "Scientific Data",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41597-026-08777-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
+    {
+      "doi": "10.1038/s43018-026-01318-9",
+      "title": "A foundation model integrates spatial proteomics datasets",
+      "authors": "Sha Yu",
+      "journal": "Nature Cancer",
+      "published": "2026-12-10",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s43018-026-01318-9",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
+    {
+      "doi": "10.1038/s42255-026-01671-0",
+      "title": "Metabolomic signatures link dietary patterns to type 2 diabetes risk",
+      "authors": "Huan Yun, Jie Hu, Vishal Sarsani, Xavier Loffree, Kai Luo, Buu Truong, Fenglei Wang, Magdalena Sevilla-Gonzalez, Deirdre K. Tobias, Daniela Sotres-Alvarez, Jianwen Cai, Bharat Thyagarajan, Oana Zeleznik, Mercedes Sotos-Prieto, Robert D. Burk, Yasmin Mossavar-Rahmani, Josiemer Mattei, Simin Liu, A. Heather Eliassen, Johanna W. Lampe, Kathryn M. Rexrode, Clary B. Clish, Qi Sun, Eric Boerwinkle, Robert C. Kaplan, Walter C. Willet, JoAnn E. Manson, Bing Yu, Qibin Qi, Frank B. Hu, Liming Liang, Jun Li",
+      "journal": "Nature Metabolism",
+      "published": "2026-12-10",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s42255-026-01671-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-83700-2",
+      "title": "UHPLC-HRMS/MS-based untargeted metabolomics and biochemometrics analysis revealed cytotoxic metabolites from the bark of Dovyalis abyssinica (A.Rich.) Warb",
+      "authors": "Adamu T. Bekele, Kelsey Custer, Kaleab Asres, Joshua J. Kellogg, Ephrem Engidawork",
+      "journal": "Scientific Reports",
+      "published": "2026-12-10",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-83700-2",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-81211-8",
+      "title": "The impact of clinical characteristics of preterm infants with necrotizing enterocolitis on the composition of the intestinal microbiota",
+      "authors": "Jing Chen, Rimke R. de Kroon, Shijia Li, Sofia El Manouni El Hassani, Andries E. Budding, Vanesa Dijkstra-Muncan, Johannes B. van Goudoever, Hendrik J. Niemarkt, Chris H. P. van den Akker, Tim G. J. de Meij, The Generation P Study Group, Aranka J. van Wesemael, Nina M. Frerichs, Marlou M. A. Kouwenberg-Raets, Christian V. Hulzebos, Esther d’Haens, Willem P. de Boode, Marijn J. Vermeulen, Daniel C. Vijlbrief, Veerle Cossey",
+      "journal": "Scientific Reports",
+      "published": "2026-12-10",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-81211-8",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-79756-9",
+      "title": "Prognostic value of m6A RNA regulators in breast cancer: a systematic review and meta-analysis",
+      "authors": "Osama Alkeilani, Humam Emad Rajha, Ahmed Arabi, Ahmad Hamdan, Maisa I. Alkailani",
+      "journal": "Scientific Reports",
+      "published": "2026-12-10",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-79756-9",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
     {
       "doi": "10.1038/s41597-026-09074-2",
       "title": "A gonadal proteomic resource across adult reproductive stages in the yellow mealworm Tenebrio molitor",
@@ -23,6 +142,23 @@
       "link": "https://doi.org/10.1038/s41597-026-09074-2",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-10T08:53:56.565097+00:00"
+    },
+    {
+      "doi": "10.1038/s41592-026-03405-2",
+      "title": "Toward plant single-cell metabolomics atlases",
+      "authors": "Christopher R. Anderton, Shijuan Yan, Asaph Aharoni, Amir Ahkami, Mustafa Bulut, Jazz Dickinson, Sibongile Mafu, Gaurav Moghe, Toshihiro Obata, Aleksandra Skirycz, Nanna Bjarnholt, Alisdair R. Fernie",
+      "journal": "Nature Methods",
+      "published": "2026-12-10",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41592-026-03405-2",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
     },
     {
       "doi": "10.1038/s41540-026-00858-1",
@@ -57,6 +193,23 @@
       "link": "https://doi.org/10.1038/s41522-026-01224-z",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-10T08:53:56.565097+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-79927-2",
+      "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
+      "authors": "Dan Dascenco, Gabriele Marcassa, Anastasia Mallopoulou, Jeroen Vandensteen, Lars Lefever, Elke Leysen, Malou Reverendo, Ine Vlaeminck, Blanca Lorente-Echeverría, Artemis Koumoundourou, Danie Daaboul, Joris Vandenbempt, Sara Calafate, Bart Ghesquière, Keimpe Wierda, Pedro Magalhães, Joris de Wit",
+      "journal": "Nature Communications",
+      "published": "2026-12-10",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-79927-2",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-11T07:10:59.153414+00:00"
     },
     {
       "doi": "10.1038/s41698-026-01780-9",
@@ -11791,144 +11944,6 @@
       "link": "https://doi.org/10.1038/s41467-026-77657-z",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s44324-026-00134-0",
-      "title": "Author Correction: An oral tyrosine challenge test for functional phenotyping of microbiota-derived phenyl sulfate production",
-      "authors": "Ting-Yun Lin, Szu-Chun Hung, Takaaki Abe",
-      "journal": "npj Metabolic Health and Disease",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s44324-026-00134-0",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-15T23:06:44.396695+00:00"
-    },
-    {
-      "doi": "10.1038/s42255-026-01589-7",
-      "title": "Paediatric proteomic signatures of cardiometabolic disease-associated traits predict adult disease outcomes",
-      "authors": "Joshua M. Landman, Heather M. Highland, Andrew S. Perry, Annie G. Howard, Quanhu Sheng, Anna Lorenz, Alexandra B. Palmer, Shilin Zhao, Wanying Zhu, Xinruo Zhang, Victoria L. Buchanan, Elizabeth G. Frankel, Rashedeh Roshani, Alyssa Scartozzi, Eric H. Farber-Eger, Mohammad Y. Anwar, Jessica K. Sprinkles, Ash Breidenbach, Ting-Chen Wang, Christine A. Ballard, Matthew Nayor, Jaclyn Tamaroff, Absalon Gutierrez, Lauren E. Petty, Alexander S. Petty, Benjamin Lippi, Lindsay Fernandez-Rhodes, Hung-Hsin Chen, Mohanraj Krishnan, Mariaelisa Graff, Katie A. Meyer, Miryoung Lee, Kristin L. Young, Quinn Wells, Kahraman Tanriverdi, Jane E. Freedman, Eric R. Gamazon, Joseph B. McCormick, Susan P. Fisher-Hoch, Penny Gordon-Larsen, Jennifer E. Below, Kari E. North, Ravi V. Shah",
-      "journal": "Nature Metabolism",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s42255-026-01589-7",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s42255-026-01588-8",
-      "title": "Childhood proteomic signatures that predict adult cardiometabolic disease",
-      "authors": "",
-      "journal": "Nature Metabolism",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s42255-026-01588-8",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-70144-x",
-      "title": "Multi-compartment microbial and metabolomic signatures are associated with acute asthma exacerbation in seasonal pollinosis: a nested matched case–control study",
-      "authors": "Le Cui, Na Gao, Kai Guan, Wendong Hao",
-      "journal": "Scientific Reports",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-70144-x",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41597-026-08196-x",
-      "title": "A multi-omics dataset of the developing zebrafish intestine: longitudinal transcriptomic and microbiome profiles in wild-type and IgZ knockout models",
-      "authors": "Raktakamol Pharrat, Xuyang Zhao, Zhengben Wu, Congran Bei, Yongyao Yu",
-      "journal": "Scientific Data",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Microbiome",
-        "Multiomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41597-026-08196-x",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41522-026-01070-z",
-      "title": "Circadian regulation of the gut microbiome in ruminants: opportunities for targeted microbiota manipulation and optimized timing for interventions",
-      "authors": "Yangyi Hao, Weixuan Tang, Wei Wang, Hanbeen Kim, Mi Zhou, Youyoung Choi, Linshu Jiang, Shoukun Ji, Zhijun Cao, Ya Jing Wang, Hongjian Yang, Bowen Zheng, Le Luo Guan, Shengli Li",
-      "journal": "npj Biofilms and Microbiomes",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41522-026-01070-z",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c05029",
-      "title": "Exposomic Assessment of Endocrine-Disrupting Chemicals Using Hair: A Cross-Matrix Comparison with Serum and Urine by LC-HRMS and Metabolite Profiling",
-      "authors": "Ana González-Ruiz, Adrià Sunyer-Caldú, Rodrigo Braz Carneiro, Esteban Restrepo-Montes, Olivia Ballester-Miró, Alejandro Lobato-Berezo, Ramón M. Pujol, Montse Marquès, Rubén Gil-Solsona, Pablo Gago-Ferrero",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c05029",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c04206",
-      "title": "PM2.5 Constituents and Cardiopulmonary Dysfunctions in Older Adults: A Multiomics Approach Unveiling Molecular Pathways",
-      "authors": "Yu Wang, Jianlong Fang, Xiang Zhao, Yunhan Zou, Chenfeng Li, Jiaonan Wang, Shilu Tong, Song Tang, Chen Chen, Xiaoming Shi",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-09-11",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c04206",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
     }
   ]
 }
