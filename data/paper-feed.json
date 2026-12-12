@@ -1,12 +1,97 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T07:10:59.153414+00:00",
+  "checkedAt": "2026-12-12T01:39:34.985182+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s42003-026-11418-y",
+      "title": "Multi-scale genomic analyses disentangle convergence from concordance and antagonism between Alzheimer’s disease and type 2 diabetes",
+      "authors": "Emmanuel O. Adewuyi, Asa Auta, Olayinka S. Okoh, Kaja Selmer, Kristina Gervin, Dale R. Nyholt, Gavin Pereira",
+      "journal": "Communications Biology",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11418-y",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1126/sciadv.aeb7781",
+      "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
+      "authors": "Teng Teng Xu, Andreas Metousis, Xin Zhang, Lisa Kainacher, Barbara Steigenberger, Katherine G. Madden, Agnes Bilecz, Isabel Alcazar, Lisa Schweizer, Charlotte Duteil, Sofia Rossini, Ernst Lengyel, Eva Obermayr, Ziv Shulman, Thierry M. Nordmann, Eric L. Lindberg, Daniel Reichart, Matthias Mann, Peter J. Murray",
+      "journal": "Science Advances",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1126/sciadv.aeb7781",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1038/s44324-026-00142-0",
+      "title": "The promise of integrative multi-omics and systems biology approaches in defining endometrial cancer risk",
+      "authors": "Karl M. Kowalewski, Tigist Y. Tamir, Melinda S. Yates",
+      "journal": "npj Metabolic Health and Disease",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s44324-026-00142-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1038/s42003-026-11413-3",
+      "title": "Practical guidance for multi-omics machine learning modelling",
+      "authors": "Md Mamunur Rashid, Kumar Selvarajoo",
+      "journal": "Communications Biology",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11413-3",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1038/s41698-026-01819-x",
+      "title": "Multi-omic characterization of dysfunctional immune remodeling associated with neoadjuvant chemoradiotherapy resistance in esophageal squamous cell carcinoma",
+      "authors": "Shuliang Zhang, Yangping Shentu, Song Wang, Caihong Ren, Hua Bao, Xiaowei Zhang, Shiping Lu, Xiaoxiao Chen, Junrong Yan, Jinxian He, Linying Chen, Tianxing Guo",
+      "journal": "npj Precision Oncology",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41698-026-01819-x",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
     {
       "doi": "10.1038/s41598-026-83284-x",
       "title": "Comparison and characterization of the bacterial microbiota of wild Pecari tajacu and Didelphis marsupialis from the rainforest",
@@ -40,6 +125,74 @@
       "link": "https://doi.org/10.1038/s41597-026-08777-w",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-11T07:10:59.153414+00:00"
+    },
+    {
+      "doi": "10.1038/s41591-026-04841-5",
+      "title": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial",
+      "authors": "Nicholas Turner, Matthew P. Goetz, Deli Liu, Patrick Neven, Christine Desmedt, Sherene Loi, Stephanie L. Graff, Sarat Chandarlapaty, Hironobu Sasano, Carlos L. Arteaga, Nadia Harbeck, Joyce O’Shaughnessy, Miguel Martin, Priya Rastogi, Hope S. Rugo, Cynthia Sandoval, Helen Won, Ran Wei, Ashwin Shahir, Maria Munoz, Stephen Johnston",
+      "journal": "Nature Medicine",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41591-026-04841-5",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1038/s41540-026-00873-2",
+      "title": "Quantifying the environmental filtering of pathogenic microbiota in hospital-associated Blattella germanica via neutral community modeling",
+      "authors": "Bing Wang, Lingya Wei, Min Lu, Weiran Wang, Hui Jin",
+      "journal": "npj Systems Biology and Applications",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41540-026-00873-2",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1038/s41514-026-00593-1",
+      "title": "Sex-specific plasma proteomic signatures of incident Alzheimer’s disease: 15-year trajectories and risk prediction",
+      "authors": "Bo Xie, Chunying Fu, Juan Li, Yixuan Xie, Yimeng Wang, Zhen Qin, Ruiqi Xu, Dongshan Zhu",
+      "journal": "npj Aging",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41514-026-00593-1",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-80092-9",
+      "title": "Effects of iron combined with prebiotics or lactoferrin on anaemia and the gut microbiome in Kenyan infants: a randomized controlled trial",
+      "authors": "S. Nyilima, A. Giorgetti, A. Geirnaert, E. Mwasi, F. Constancias, Z. Jin, Y. Ren, S. Karanja, NU Stoffel, C. Lacroix, GM Brittenham, H. Li, MB Zimmermann",
+      "journal": "Nature Communications",
+      "published": "2026-12-11",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-80092-9",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
     },
     {
       "doi": "10.1038/s43018-026-01318-9",
@@ -911,6 +1064,23 @@
       "link": "https://doi.org/10.1038/s41467-026-79670-8",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-02T05:55:13.665296+00:00"
+    },
+    {
+      "doi": "10.1016/j.xplc.2026.102254",
+      "title": "A robust chemical proteomics approach reveals calcium-dependent dynamic protein ADP-ribosylation in plant cells",
+      "authors": "Yang Li, Jinyu Fu, Wenyang Zhang, Qilong Yang, Ziyan Li, Xiuchan Yang, Yixuan Ye, Wanshan Li, Zhonghui Zhang, Chengwei Yang, Shijuan Yan, Jianbin Lai",
+      "journal": "Plant Communications",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1016/j.xplc.2026.102254",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T01:39:34.985182+00:00"
     },
     {
       "doi": "10.1016/j.xplc.2026.102212",
@@ -11840,108 +12010,6 @@
         "metabolomics"
       ],
       "link": "https://doi.org/10.1038/s41564-026-02495-0",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s42003-026-10939-w",
-      "title": "Integrated transcriptomics and metabolomics reveal key metabolic pathway responses in Myzus persicae (Sulzer) to facilitate arbovirus transmission under cold stress",
-      "authors": "Mengshuang Yao, Yingqin He, Zhili Li, Lingyi Liu, Changhao Lu, Runa Zhao, Wei Zhou, Wenlong Chen",
-      "journal": "Communications Biology",
-      "published": "2026-09-12",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s42003-026-10939-w",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-71328-1",
-      "title": "Multi-omics profiling identifies neuroinflammation-related genes and exosomal miRNA as robust diagnostic signatures for Parkinson’s disease",
-      "authors": "Dongdong Wu, Xinxin Ma, Huimin Chen, Huijing Liu, Jing He",
-      "journal": "Scientific Reports",
-      "published": "2026-09-12",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-71328-1",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-71204-y",
-      "title": "Gut-selective integrin-targeted therapy improves metabolic pathways in the early immune activation mouse model of autism spectrum disorder as revealed by untargeted metabolomics",
-      "authors": "Giuseppina Fanelli, Veronica Lelli, Rosa Luisa Potenza, Laura Ricceri, Roberta De Simone, Monica Boirivant, Alessia Butera, Anna Maria Timperio",
-      "journal": "Scientific Reports",
-      "published": "2026-09-12",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-71204-y",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-69973-7",
-      "title": "Efficacies of three anti-Salmonella additives - bacteriophage, formaldehyde, and formic acid - within the animal food microbiota",
-      "authors": "Beilei Ge, Qianru Yang, Ryan C. McDonald, Kelly J. Domesle, Saul Sarria, Xin Li, Karen G. Jarvis, Daniel A. Tadesse",
-      "journal": "Scientific Reports",
-      "published": "2026-09-12",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-69973-7",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41597-026-08280-2",
-      "title": "Multi-tissue mRNA-seq, miRNA-seq and single-cell RNA-seq data from heat-stressed lactating Holstein cows",
-      "authors": "Zitai Guo, Shengtao Gao, Lu Ma, Dengpan Bu",
-      "journal": "Scientific Data",
-      "published": "2026-09-12",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41597-026-08280-2",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-77657-z",
-      "title": "Leveraging high-throughput proteomics and AI-based protein folding to accelerate VAV1 molecular glue discovery",
-      "authors": "Hanfeng Lin, Xin Yu, Haiyang Zheng, Ran Cheng, Min Zhang, Xiaoli Qi, Yen-Yu Yang, Shengmin Zhou, Rui Qi, Ly Le, Andrea Bortolato, Semen Yesylevskyy, Alan Nafiiev, Xing Che, Jin Wang",
-      "journal": "Nature Communications",
-      "published": "2026-09-12",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-77657-z",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
