@@ -1,12 +1,33 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-12T01:39:34.985182+00:00",
+  "checkedAt": "2026-12-12T17:01:24.903291+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s42003-026-11454-8",
+      "title": "Merits and challenges of plasma proteomics on association replicability",
+      "authors": "Zeyu Jiao, Yixin Zhang, Yinglei Lai, Jujiao Kang, Liang Ma, Wei Zhao, Jia You, Wei Cheng, Jianfeng Feng",
+      "journal": "Communications Biology",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Metabolomics",
+        "Proteomics",
+        "Multiomics"
+      ],
+      "groups": [
+        "metabolomics",
+        "proteomics",
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11454-8",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-12T17:01:24.903291+00:00"
+    },
     {
       "doi": "10.1038/s42003-026-11418-y",
       "title": "Multi-scale genomic analyses disentangle convergence from concordance and antagonism between Alzheimer’s disease and type 2 diabetes",
@@ -23,6 +44,108 @@
       "link": "https://doi.org/10.1038/s42003-026-11418-y",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-12-12T01:39:34.985182+00:00"
+    },
+    {
+      "doi": "10.1038/s42003-026-11322-5",
+      "title": "The Trichoderma metabolite 3-α-galactobiose mediates bacterial recruitment and functional reassembly of the rhizosphere microbiome in Solanum lycopersicum",
+      "authors": "Yadong Shao, Haiying Peng, Lisheng Zhang, Zuohereguli Kuerban, Yanwei Ma, Tianjie Yang, Roeland L. Berendsen, Yangchun Xu, Caixia Dong, Qirong Shen",
+      "journal": "Communications Biology",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s42003-026-11322-5",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T17:01:24.903291+00:00"
+    },
+    {
+      "doi": "10.1038/s41698-026-01836-w",
+      "title": "A proteomic landscape of primary and metastatic colorectal cancer",
+      "authors": "Kan Xu, Zhenxin Zhu, Junjie Xing, Mengjiao Wang, Xiaolin Zhang, Xiaohua Man, Xiaojun Wu, Ying Chen, Guanzhen Yu",
+      "journal": "npj Precision Oncology",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41698-026-01836-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T17:01:24.903291+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-83378-6",
+      "title": "Nasopharyngeal microbiome signatures of cumulative upper respiratory infection burden in clinically well young children",
+      "authors": "Ngo C. Quang, Nguyen T.D. Thuy, Tran D. Hung, Tran H.H. Dang, Huynh T. Trung, Duong TK. Loan, Nguyen H.P. Phung, Tran D. Long",
+      "journal": "Scientific Reports",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-83378-6",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-12T17:01:24.903291+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-77589-0",
+      "title": "Integrated LC–MS chemometrics and in silico prioritization identify cytotoxic metabolite candidates from Red Sea brown algae",
+      "authors": "Hamada A. A. Noreldeen",
+      "journal": "Scientific Reports",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-77589-0",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-12T17:01:24.903291+00:00"
+    },
+    {
+      "doi": "10.1038/s41538-026-01266-9",
+      "title": "Genome-scale metabolic reconstruction of Bos taurus and multi-omics analysis of Hanwoo muscle satellite cells to advance cultured meat production",
+      "authors": "Junkyu Lee, Jaehyun Kim, Hyun Won Bae, Bo Hye Park, Minji Kim, Byung Kwon Jung, Juyeon Kim, Dong Hun Kang, SungGun Lee, Ki Yong Chung, Hyun Uk Kim",
+      "journal": "npj Science of Food",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01266-9",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T17:01:24.903291+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-80319-9",
+      "title": "Akkermansia muciniphila extracellular vesicles protect mice with depleted microbiota from Salmonella Enteritidis via RARα activation",
+      "authors": "Wei Rao, Xingrui Xu, Tenglong Miao, Zhenzhen Ning, Chongyang Lyu, Boyuan Wang, Yongjin Dai, Junsheng Sheng, Xinqi Yang, Duomin Li, Wanling Li, Yang Dong, Xinglian Xu, Guanghong Zhou, Huhu Wang",
+      "journal": "Nature Communications",
+      "published": "2026-12-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-80319-9",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-12T17:01:24.903291+00:00"
     },
     {
       "doi": "10.1126/sciadv.aeb7781",
