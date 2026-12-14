@@ -1,12 +1,63 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-13T08:44:17.238707+00:00",
+  "checkedAt": "2026-12-14T05:08:42.109867+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s44434-026-00010-4",
+      "title": "Plant species shape gut microbiota assembly and metabolic reprogramming associated with developmental variation in a wild phytophagous beetle",
+      "authors": "Yu-Xi Zhu, Jia-Yin Fan, Zhang-Rong Song, Ning-Qi Wang, Huan-Huan Zhang, Yu-Zhou Du",
+      "journal": "npj Entomology",
+      "published": "2026-12-14",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s44434-026-00010-4",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-14T05:08:42.109867+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-75964-5",
+      "title": "Optimizing anti-virulence metabolites in sweet basil (Ocimum basilicum L.): tissue culture and integrative metabolomics",
+      "authors": "Marwa M. ABD EL Motaleb, Seham S. El-Hawary, Mona M. Okba, Essam M. Abd El-Kadder, Mostafa E. Rateb, Usama Ramadan Abdelmohsen, Ahmed F. Essa, Mariam Hassan",
+      "journal": "Scientific Reports",
+      "published": "2026-12-13",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-75964-5",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-14T05:08:42.109867+00:00"
+    },
+    {
+      "doi": "10.1038/s41538-026-01277-6",
+      "title": "Taurine in diet–gut microbiome interactions: intestinal availability, metabolic fates and host responses",
+      "authors": "Jianmin Zhou, Yu Fu, Haijun Zhang, Guanghai Qi, Jing Wang, Shugeng Wu",
+      "journal": "npj Science of Food",
+      "published": "2026-12-13",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01277-6",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-14T05:08:42.109867+00:00"
+    },
     {
       "doi": "10.1038/s42003-026-11454-8",
       "title": "Merits and challenges of plasma proteomics on association replicability",
@@ -12032,108 +12083,6 @@
       ],
       "link": "https://doi.org/10.1021/acs.est.6c04347",
       "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s42003-026-10954-x",
-      "title": "The gut microbiome of Haemaphysalis longicornis mediates detoxification of the plant-derived insecticide Cinnamaldehyde",
-      "authors": "Zhihua Gao, Wenxia Lv, Feidi Guo, Xiaofeng Xu, Ruya Cao, Weijia Xing, Jiayi Zhang, Weikang Zhao, Xinyu Zhang, Xiaolong Yang",
-      "journal": "Communications Biology",
-      "published": "2026-09-14",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s42003-026-10954-x",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41746-026-03254-5",
-      "title": "A novel multiomics machine learning signature identifies rapid progression in clinically low risk prostate cancer",
-      "authors": "Alexandra Rafeletou, Faezeh Fathi, Tatjana Kiseļova, Golnaz Taheri, Arian Lundberg",
-      "journal": "npj Digital Medicine",
-      "published": "2026-09-14",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41746-026-03254-5",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41698-026-01703-8",
-      "title": "Integrated multi-omics reveals ITGB2 drives the mesenchymal transition in glioblastoma via FAK signaling",
-      "authors": "Zefeng Song, Chengzhi Cui, Fushun Piao, Siqi Song, Yunxiang Hu, Hong Wang, Wen Zhou, Hongzhu Lv, Cheng Guo, Sibo Liu, Kai Xu",
-      "journal": "npj Precision Oncology",
-      "published": "2026-09-14",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41698-026-01703-8",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-71631-x",
-      "title": "Multi-omics insights into the regulation of yak longissimus dorsi muscle by dietary energy levels",
-      "authors": "Boxuan Yang, Xiangfei Zhang, Ying Yu, Xiaolin Luo, Tianwu An, Jiuqiang Guan, Qin Bai, Quan Sha, Mengen Xu, Hongwen Zhao",
-      "journal": "Scientific Reports",
-      "published": "2026-09-14",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-71631-x",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41575-026-01258-w",
-      "title": "Drug–microbiome–host interactions: antimicrobial effects of non-antibiotic compounds",
-      "authors": "Jacobo de la Cuesta-Zuluaga, Kiran R. Patil, Lisa Maier",
-      "journal": "Nature Reviews Gastroenterology & Hepatology",
-      "published": "2026-09-14",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41575-026-01258-w",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41564-026-02495-0",
-      "title": "Translating soil microbiome knowledge into agricultural decisions",
-      "authors": "Vitor Luciano Costa da Silva, Bárbara Caroline Niza Silva de Alvarenga, Francisco Dini-Andreote, Victor Satler Pylro",
-      "journal": "Nature Microbiology",
-      "published": "2026-09-14",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41564-026-02495-0",
-      "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
