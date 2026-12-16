@@ -1,12 +1,99 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T03:48:14.547690+00:00",
+  "checkedAt": "2026-12-16T18:59:44.693221+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s44400-026-00157-w",
+      "title": "Multi-omics integration of blood pTau181 and metabolomics improves prognostic discrimination in mild cognitive impairment",
+      "authors": "Tereza Kacerova, Jack J.J.J. Miller, Daniel E. Radford-Smith, Stephen M. Smith, Fredrik Jernerén, Alexander F. Jeans, Dawn Shepherd, Elisabete Pires, Sebastian de Jel, Qingxia Gong, Eric Schiffer, Laia Montoliu-Gaya, Nicholas J. Ashton, Thomas Olsen, David Leppert, Henrik Zetterberg, Helga Refsum, James S. O. McCullagh, A. David Smith, Daniel C. Anthony",
+      "journal": "npj Dementia",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Metabolomics",
+        "Multiomics"
+      ],
+      "groups": [
+        "metabolomics",
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s44400-026-00157-w",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-78087-z",
+      "title": "Genomic–microbiome associations in the soybean pest Euschistus heros (Hemiptera: Pentatomidae)",
+      "authors": "Matheus Sartori Moro, Thiago Deomar Ludwig, Ana Flavia Francisconi, Matheus Scaketti, Lucas William Mendes, José Baldin Pinheiro, Maria Imaculada Zucchi",
+      "journal": "Scientific Reports",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-78087-z",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
+      "doi": "10.1038/s41592-026-03360-y",
+      "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling",
+      "authors": "Mengzhen Li, Shiyan Li, Hengxin Liu, Xuanpei Zhai, Jie Li, Yanan Du, Xiaolu Li, Jiawei Tong, Jian Zhang, Rong Zhang, Zhangyue Song, Quanjiang Ji, Yuan Luo, Ting Zhang, Wu Wei, Yifan Liu",
+      "journal": "Nature Methods",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41592-026-03360-y",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
+      "doi": "10.1038/s41588-026-02897-0",
+      "title": "Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+      "authors": "He Yan, Wenchao Chi, Weibing Xun, Aiyuan Ma, Chenyu Shi, Danhui Qian, Zhou Xu, Yi Ren, Wei Xuan, Jianmin Wan, Qirong Shen, Chunming Wang, Ruifu Zhang",
+      "journal": "Nature Genetics",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41588-026-02897-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
+      "doi": "10.1038/s41574-026-01351-9",
+      "title": "Advances in gut microbiome–body–brain crosstalk in metabolic disease",
+      "authors": "Yolanda Sanz",
+      "journal": "Nature Reviews Endocrinology",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41574-026-01351-9",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
     {
       "doi": "10.1038/s41538-026-01291-8",
       "title": "Green tea polyphenol EGCG alleviates intestinal infection by inhibiting glucuronidase mediated glucuronic acid metabolism",
@@ -23,6 +110,41 @@
       "link": "https://doi.org/10.1038/s41538-026-01291-8",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-12-16T03:48:14.547690+00:00"
+    },
+    {
+      "doi": "10.1038/s41522-026-01249-4",
+      "title": "The vaginal microbiota and preterm birth in Bangladesh",
+      "authors": "S. Tuddenham, E. Gough, L. Kan, S. Chakraborty, AB Labrique, LSF Wu, H. Ali, M. Rashid, TJ Siddiqua, GM Yazdy, P. Gajer, M. France, J. Ravel, KP West, P. Christian, DJ Erchick",
+      "journal": "npj Biofilms and Microbiomes",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41522-026-01249-4",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
+      "doi": "10.1038/s41522-026-01220-3",
+      "title": "Validation of microbiome associated variance of the plasma metabolome after microbiome depletion in MASLD patients",
+      "authors": "Mark Davids, Hilde Herrema, Albert K. Groen, Abraham S. Meijnikman, Max Nieuwdorp",
+      "journal": "npj Biofilms and Microbiomes",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Metabolomics",
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41522-026-01220-3",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
     },
     {
       "doi": "10.1038/s43587-026-01280-2",
@@ -1633,6 +1755,23 @@
       "firstSeen": "2026-12-15T05:20:59.065733+00:00"
     },
     {
+      "doi": "10.1016/j.xcrm.2026.103226",
+      "title": "Longitudinal analysis reveals microbiome-associated metabolic recovery after sleeve gastrectomy",
+      "authors": "Xiuchao Wang, Yuwen Jiao, Lin Zhu, Shuai Chen, Jiaming Xue, Mengke Gao, Quanbin Dong, Yuancheng Shao, Xihan Gu, Yicheng Jiang, Qi Liu, Yi Sun, Haoran Li, Jie Zhao, Yan Zhou, Yifeng Wang, Wei Sun, Dongmei Wang, Xiangqing Kong, Lianmin Chen, Liming Tang",
+      "journal": "Cell Reports Medicine",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.xcrm.2026.103226",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
       "doi": "10.1016/j.xcrm.2026.103224",
       "title": "Microbiota and breastfeeding pathways in mitigating the impact of maternal distress on child neurodevelopment",
       "authors": "Carmen Tessier, Shilin Zhao, Ye Peng, Nadia P. Morales-Lizcano, Piushkumar J. Mandhane, Theo J. Moraes, Charisse Petersen, Elinor Simons, Stuart E. Turvey, Padmaja Subbarao, James A. Scott, Piush Mandhane, Hein M. Tun, Anita L. Kozyrskyj",
@@ -2058,6 +2197,40 @@
       "link": "https://doi.org/10.1016/j.devcel.2026.11.004",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-10T08:53:56.565097+00:00"
+    },
+    {
+      "doi": "10.1016/j.crmeth.2026.101695",
+      "title": "Multi-center detection of intestinal tumors via federated learning on gut microbiome data",
+      "authors": "Yangyang Sun, Xingyun Chen, Jieqi Xing, Shunyao Wu, Xiaoquan Su",
+      "journal": "Cell Reports Methods",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.crmeth.2026.101695",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
+      "doi": "10.1016/j.crmeth.2026.101694",
+      "title": "Mass-spectrometry-based FACS-proteomics for functional immune phenotyping of peripheral blood mononuclear cell subsets",
+      "authors": "Marta Velasco Santiago, Ole Østergaard, Inge Marie Svane, Anders H. Kverneland, Jesper V. Olsen",
+      "journal": "Cell Reports Methods",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1016/j.crmeth.2026.101694",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-16T18:59:44.693221+00:00"
     },
     {
       "doi": "10.1016/j.cmet.2026.11.019",
