@@ -1,12 +1,46 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T01:27:51.210089+00:00",
+  "checkedAt": "2026-12-17T08:36:22.717216+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41698-026-01801-7",
+      "title": "Spatial multi-omics reveals tumor–immune ecosystems driving immunotherapy resistance in PDAC",
+      "authors": "Barbara Mandriani, Maria Serena Roca, Elena Di Gennaro, Alfredo Budillon",
+      "journal": "npj Precision Oncology",
+      "published": "2026-12-17",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41698-026-01801-7",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-17T08:36:22.717216+00:00"
+    },
+    {
+      "doi": "10.1021/acs.est.6c14677",
+      "title": "Expanding PFAS Human Exposure Profiles via Hair Biomonitoring: Integrated Targeted and Nontargeted Approaches Characterize Previously Unreported Species",
+      "authors": "Jing-Fang Hsu, Chih-Wei Chang, Yu-Xuan Lin, Pao-Chi Liao",
+      "journal": "Environmental Science & Technology",
+      "published": "2026-12-17",
+      "year": "2026",
+      "tags": [
+        "Exposomics"
+      ],
+      "groups": [
+        "exposomics"
+      ],
+      "link": "https://doi.org/10.1021/acs.est.6c14677",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-17T08:36:22.717216+00:00"
+    },
     {
       "doi": "10.1126/scitranslmed.aeh6358",
       "title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application",
