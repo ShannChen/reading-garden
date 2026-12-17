@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T19:08:03.593093+00:00",
+  "checkedAt": "2026-12-17T23:41:01.053313+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -23,6 +23,23 @@
       "link": "https://doi.org/10.1038/s41698-026-01801-7",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-12-17T08:36:22.717216+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-81184-2",
+      "title": "GLORI-DUO reveals differential demethylation activity of FTO toward m6A and m6Am",
+      "authors": "Ye Xiao, Zhe Zhou, Hanxiao Sun, Kai Li, Meiling Zhang, Chengqi Yi",
+      "journal": "Nature Communications",
+      "published": "2026-12-17",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-81184-2",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-17T23:41:01.053313+00:00"
     },
     {
       "doi": "10.1038/s41467-026-80485-w",
