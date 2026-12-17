@@ -1,12 +1,29 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T18:59:44.693221+00:00",
+  "checkedAt": "2026-12-17T01:27:51.210089+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1126/scitranslmed.aeh6358",
+      "title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application",
+      "authors": "Sandra Laternser, Sarah Brüningk, Andrea Joseph De Micheli, Elizabeth McDonough, Antonela Petrovic, Elisabeth Jane Rushing, Christine Surrette, Julia Bugajska, Augustine Eze, Caroline Ann Kopsidas, Lindsay B. Kilburn, Luisa Machado, Susanne Dettwiler, Fabiola Prutek, Noelia Casares, Daniel de la Nava, Vincenzo Mazza, Denise Morinigo, Fiona Ginty, Calixto-Hope G. Lucas, Sridevi Yadavilli, Matthew D. Dun, Michael Grotzer, Ana Sofia Guerreiro Stücklin, Roger Packer, Miriam Bornhorst, Heather Gordish-Dressman, Marta María Alonso, Itay Raphael, Sabine Mueller, Gary Kohanbash, Javad Nazarian",
+      "journal": "Science Translational Medicine",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1126/scitranslmed.aeh6358",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-17T01:27:51.210089+00:00"
+    },
     {
       "doi": "10.1038/s44400-026-00157-w",
       "title": "Multi-omics integration of blood pTau181 and metabolomics improves prognostic discrimination in mild cognitive impairment",
@@ -25,6 +42,23 @@
       "link": "https://doi.org/10.1038/s44400-026-00157-w",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-12-16T18:59:44.693221+00:00"
+    },
+    {
+      "doi": "10.1038/s41746-026-03714-y",
+      "title": "A retinal proteomics benchmark defines a task specific trust boundary for biomedical large language models",
+      "authors": "Huangdong Li, Shaopeng Yang, Sixi Zeng, Ziyu Zhu, Wenyong Huang, Wei Wang",
+      "journal": "npj Digital Medicine",
+      "published": "2026-12-16",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41746-026-03714-y",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-17T01:27:51.210089+00:00"
     },
     {
       "doi": "10.1038/s41598-026-78087-z",
@@ -12322,23 +12356,6 @@
         "exposomics"
       ],
       "link": "https://doi.org/10.1021/acs.est.6c05073",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41564-026-02493-2",
-      "title": "Functional capacities drive recruitment of bacteria into plant root microbiota",
-      "authors": "Gijs Selten, Florian Lamouche, Adrián Gómez-Repollés, José Luiz López, Xiao-mei Zhang, Caitlan Smart, Zuzana Blahovska, Geovanna Zarate Camargo, Simon Kelly, Ronnie de Jonge, Simona Radutoiu",
-      "journal": "Nature Microbiology",
-      "published": "2026-09-17",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41564-026-02493-2",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
