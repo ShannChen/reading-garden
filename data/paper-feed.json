@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T08:36:22.717216+00:00",
+  "checkedAt": "2026-12-17T19:08:03.593093+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -23,6 +23,23 @@
       "link": "https://doi.org/10.1038/s41698-026-01801-7",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-12-17T08:36:22.717216+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-80485-w",
+      "title": "Spatiotemporal multi-omic atlas of pig testis defines molecular basis of mammalian spermatogenesis and male fertility",
+      "authors": "Siwen Wu, Pinli Hu, Zhili Li, Di Zhu, Qianxi Liang, Qing Lin, Xing Yang, Xiaoxian Xu, Chaobin Qin, Junchao Wang, Meiqin Cai, Renqiang Yuan, Xuehua Li, Zilu Zhang, Dongze Li, Panjie Xia, Mingqiong Li, Lin Zhu, Hong Lan, Xiaolong Lu, Jing Liu, Jiuju Luo, Zhanwei Zhuang, Fumei Chen, Zhe Zhang, Wan-Sheng Liu, Longqi Liu, Shuhong Zhao, Haiyong Zhou, Qingyou Liu, Haojing Shao, Lingzhao Fang, Yunxiang Zhao",
+      "journal": "Nature Communications",
+      "published": "2026-12-17",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-80485-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-17T19:08:03.593093+00:00"
     },
     {
       "doi": "10.1021/acs.est.6c14677",
