@@ -1,12 +1,29 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T08:29:13.842955+00:00",
+  "checkedAt": "2026-12-18T19:02:36.650392+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s42255-026-01666-x",
+      "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
+      "authors": "Lídia Cedó, Teresa Villanueva-Carmona, Brenno Astiarraga, Jacqueline A. Koehler, Catalina Núñez-Roa, Pau Caro, M-Mar Rodríguez-Peña, Erika Scholz, Nademah Tamkin, Marta Santos-Hernández, Ramon Bosch, Massimo Federici, José-Manuel Fernández-Real, Fiona M. Gribble, Frank Reimann, Daniel J. Drucker, Joan Vendrell, Sonia Fernández-Veledo",
+      "journal": "Nature Metabolism",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s42255-026-01666-x",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T19:02:36.650392+00:00"
+    },
     {
       "doi": "10.1038/s41598-026-84621-w",
       "title": "Proteomic analysis reveals cold-tolerance mechanisms of Litopenaeus vannamei involved in cold stress",
@@ -42,6 +59,23 @@
       "firstSeen": "2026-12-18T08:29:13.842955+00:00"
     },
     {
+      "doi": "10.1038/s41598-026-84013-0",
+      "title": "Retraction Note: RNA N6-methyladenosine modification is required for miR-98/MYCN axis-mediated inhibition of neuroblastoma progression",
+      "authors": "Junmei Cheng, Lingling Xu, Liqiang Deng, Lan Xue, Qingmei Meng, Furong Wei, Jinghua Wang",
+      "journal": "Scientific Reports",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-84013-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T19:02:36.650392+00:00"
+    },
+    {
       "doi": "10.1038/s41598-026-83987-1",
       "title": "Proteomic profiling of in vitro cultured neonatal and adult megakaryopoiesis",
       "authors": "Georgios Malamas, Lucas J. Kuijpers-Korporaal, Eva R. Smit, Carmen van der Zwaan, Maartje van den Biggelaar, Teunis J. P. van Dam, Emile van den Akker, Arie J. Hoogendijk",
@@ -59,6 +93,40 @@
       "firstSeen": "2026-12-18T08:29:13.842955+00:00"
     },
     {
+      "doi": "10.1038/s41522-026-01250-x",
+      "title": "Gut microbiota dysbiosis drives systemic inflammation and muscle pathology in Duchenne muscular dystrophy",
+      "authors": "Andrea Farini, Debora Mostosi, Federica Perillo, Aitor Blanco-Míguez, Antonella De Palma, Veronica Marrella, Paola Maragno, Davide Perico, Mirella Meregalli, Marzia Belicchi, Anna Falivene, Davide Bazzani, Monica Molinaro, Francesco Strati, Federica Facciotti, Maria Grazia D’Angelo, PierLuigi Mauri, Barbara Cassani, Nicola Segata, Yvan Torrente",
+      "journal": "npj Biofilms and Microbiomes",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41522-026-01250-x",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T19:02:36.650392+00:00"
+    },
+    {
+      "doi": "10.1038/s41514-026-00592-2",
+      "title": "Frailty-related plasma proteomic signatures capture multisystem biological dysregulation and predict long-term mortality",
+      "authors": "Xiru Zhang, Peidong Zhang, Jiahao Xie, Ruiyan Liu, Jielin Huang, Wenfang Zhong, Jian Gao, Xin Feng, Gege Shang, Dan Liu, Zhihao Li, Xifeng Li, Chuanzhi Duan, Chen Mao",
+      "journal": "npj Aging",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41514-026-00592-2",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T19:02:36.650392+00:00"
+    },
+    {
       "doi": "10.1038/s41467-026-81115-1",
       "title": "A context-aware single-cell proteomics analysis pipeline",
       "authors": "Carla Salomó Coll, Agata N. Makar, Alejandro J. Brenes, Joseph Inns, Matthias Trost, Neil Rajan, Simon Wilkinson, Alex von Kriegsheim",
@@ -74,6 +142,23 @@
       "link": "https://doi.org/10.1038/s41467-026-81115-1",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-12-18T08:29:13.842955+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-80013-w",
+      "title": "Multi omics characterization of CDK4 and hTERT immortalized ovine satellite cells for cultivated meat",
+      "authors": "Arian Amirvaresi, Arash Shahsavari, Reza Ovissipour",
+      "journal": "Nature Communications",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-80013-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T19:02:36.650392+00:00"
     },
     {
       "doi": "10.1038/s41698-026-01801-7",
@@ -1923,6 +2008,40 @@
       "link": "https://doi.org/10.1016/j.xplc.2026.101981",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-15T05:20:59.065733+00:00"
+    },
+    {
+      "doi": "10.1016/j.xcrm.2026.103231",
+      "title": "Targeting intestinal Fusobacterium nucleatum potentiates anti-PD-1 therapy with limited microbiome disruption",
+      "authors": "Shuli Chou, Xue Gao, Peng Wang, Shiqing Zhang, Li Jin, Peizhi Fan, Bocheng Xu, Qingru Jiang, Miaojuan Qiu, Yibo Zhao, Yiyu Zhang, Zhi Li, Xianzun Xiao, Jun Xu, Wenting Liu, Peijie Li, Chao Yin, Xiangting Zhou, Liang Luo, Meijing Li, Wenjing Zhao, Xiangyu Mou",
+      "journal": "Cell Reports Medicine",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.xcrm.2026.103231",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T19:02:36.650392+00:00"
+    },
+    {
+      "doi": "10.1016/j.xcrm.2026.103230",
+      "title": "Nutritional and temporal factors influence gut microbiota assembly in extremely preterm infants: The longitudinal randomized N-forte trial",
+      "authors": "Kotryna Simonyté Sjödin, Leila Shabani Mashcool, Pontus Challis, Fredrik Felizia, Georg Bach Jensen, Eva Landberg, Lars Naver, Fredrik Ahlsson, Anders Elfvin, Magnus Domellöf, Thomas Abrahamsson",
+      "journal": "Cell Reports Medicine",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.xcrm.2026.103230",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T19:02:36.650392+00:00"
     },
     {
       "doi": "10.1016/j.xcrm.2026.103226",
