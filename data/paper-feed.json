@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T19:02:36.650392+00:00",
+  "checkedAt": "2026-12-18T23:45:10.454801+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -23,6 +23,42 @@
       "link": "https://doi.org/10.1038/s42255-026-01666-x",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-18T19:02:36.650392+00:00"
+    },
+    {
+      "doi": "10.1038/s41698-026-01816-0",
+      "title": "Clinical multiomics for cancer therapy",
+      "authors": "Alexander Ring, Nicola Miglino, Ulrike Weber-Stadlbauer, Christina Bothou, Benjamin Kasenda, Ruben Bill, Olivier Michielin, Andreas Wicki",
+      "journal": "npj Precision Oncology",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Proteomics",
+        "Multiomics"
+      ],
+      "groups": [
+        "proteomics",
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41698-026-01816-0",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-18T23:45:10.454801+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-84927-9",
+      "title": "Green synthesis of silver nanoparticles using spittlebug foam with physicochemical, metabolomic and biological characterization",
+      "authors": "Priyanka Palakkapparambil, Veena Venugopal, Suhaibathul Husna Ambalakkulam, Ovungal Sabira, Ramesh Analiparambil Ravindran, Mohammed Amjed Alsaegh, Amayoor Varriyam Raghu, Padannappurath Sheena, Ambalath Veetil Saidmohamed Shihabudeen, Tiju Thomas, Anit Joseph, Cyril Augustine, Kodangattil Narayanan Jayaraj, Anthyalam Parambil Ajaykumar",
+      "journal": "Scientific Reports",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-84927-9",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T23:45:10.454801+00:00"
     },
     {
       "doi": "10.1038/s41598-026-84621-w",
