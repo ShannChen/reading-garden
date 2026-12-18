@@ -1,12 +1,80 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T23:41:01.053313+00:00",
+  "checkedAt": "2026-12-18T08:29:13.842955+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41598-026-84621-w",
+      "title": "Proteomic analysis reveals cold-tolerance mechanisms of Litopenaeus vannamei involved in cold stress",
+      "authors": "Chunling Yang, Weilin Zhu, Xiuli Chen, Min Peng, Qiangyong Li, Qingyun Liu, Haonan Zhao, Tiancong Chen, Digang Zeng, Bin Zhang, Xia Wang, Yongzhen Zhao",
+      "journal": "Scientific Reports",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-84621-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T08:29:13.842955+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-84615-8",
+      "title": "Adenosine deamination by HPAMPD reveals structural constraints on adenosine accessibility in RNA",
+      "authors": "Matthew J. Szucs, Tien-Hao Chen, Zhi-Yi Sun, Erbay Yigit, Nan Dai, Ira Schildkraut",
+      "journal": "Scientific Reports",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-84615-8",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-18T08:29:13.842955+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-83987-1",
+      "title": "Proteomic profiling of in vitro cultured neonatal and adult megakaryopoiesis",
+      "authors": "Georgios Malamas, Lucas J. Kuijpers-Korporaal, Eva R. Smit, Carmen van der Zwaan, Maartje van den Biggelaar, Teunis J. P. van Dam, Emile van den Akker, Arie J. Hoogendijk",
+      "journal": "Scientific Reports",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-83987-1",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-18T08:29:13.842955+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-81115-1",
+      "title": "A context-aware single-cell proteomics analysis pipeline",
+      "authors": "Carla Salomó Coll, Agata N. Makar, Alejandro J. Brenes, Joseph Inns, Matthias Trost, Neil Rajan, Simon Wilkinson, Alex von Kriegsheim",
+      "journal": "Nature Communications",
+      "published": "2026-12-18",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-81115-1",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-18T08:29:13.842955+00:00"
+    },
     {
       "doi": "10.1038/s41698-026-01801-7",
       "title": "Spatial multi-omics reveals tumor–immune ecosystems driving immunotherapy resistance in PDAC",
@@ -12218,213 +12286,6 @@
       ],
       "link": "https://doi.org/10.1038/s41467-026-77675-x",
       "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1126/sciadv.aei6934",
-      "title": "Microbiota-derived indole limits Campylobacter jejuni colonization by inhibiting respiration and metabolism",
-      "authors": "Ritam Sinha, Barsha Bhattarai, Cristina Kraemer Zimpel, Elizabeth Ottosen, Rhiannon M. LeVeque, Pallavi Singh, Victor J. DiRita",
-      "journal": "Science Advances",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1126/sciadv.aei6934",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:09:19.049538+00:00"
-    },
-    {
-      "doi": "10.1126/sciadv.aeh0260",
-      "title": "Multiomics profiling identifies molecular and cellular signatures of regular exercise in human peripheral blood",
-      "authors": "Xuemei Song, Jingzhi Lv, Siliang Ge, Sihan Xu, Yisha Wu, Yuhui Zheng, Wenwen Zhou, Lifeng Li, Yan Zhang, Jiaqiang Zhang, Zhen-xia Chen, Peng Gao, Pengbin Yin, Jianhua Yin, Chuanyu Liu",
-      "journal": "Science Advances",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Multiomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1126/sciadv.aeh0260",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:09:19.049538+00:00"
-    },
-    {
-      "doi": "10.1038/s42255-026-01591-z",
-      "title": "m6A mRNA methylation regulates pancreatic α-cell plasticity",
-      "authors": "Dario F. De Jesus, Natalie K. Brown, Garrett Fogarty, Guilherme Gabriel, Shirong Wang, Shen Wang, Lenee Shrestha, Kristin Kendall, Lily Young, Jiang Hu, Jermaine Austin, Joan Sabadell-Basallote, Sevim Kahraman, Ling Xiao, Rohit N. Kulkarni",
-      "journal": "Nature Metabolism",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Epitranscriptomics"
-      ],
-      "groups": [
-        "epitranscriptomics"
-      ],
-      "link": "https://doi.org/10.1038/s42255-026-01591-z",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s42003-026-10884-8",
-      "title": "Spatial proteomics identifies FXYD6 as a dual-site protein of neuromuscular junction in the diaphragm",
-      "authors": "Nitin Eapen, Luisa Schmidt, Michael Saynisch, Jan-Wilm Lackmann, Christian Hoegsbjerg, Abigail L. Mackey, Manuel Koch, Bent Brachvogel, Philipp Antczak, Marcus Krüger",
-      "journal": "Communications Biology",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s42003-026-10884-8",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-59272-6",
-      "title": "Metabolomic investigation of inflorescences from Cannabis sativa L. variety Earlina 8FC cultivated in southern Italy: an NMR and LC-MS/MS integrated approach",
-      "authors": "Enrico Serni, Anatoly Petrovich Sobolev, Vincenzo Montesano, Giovanni D’Orazio",
-      "journal": "Scientific Reports",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-59272-6",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41588-026-02788-4",
-      "title": "Publisher Correction: Genomic landscape of the human vaginal microbiome is linked to host genetics and population of origin",
-      "authors": "Zhuye Jie, Weiting Liang, Qiuxia Ding, Xiaomin Liu, Yunhong Zhang, Na Chen, Shenghui Li, Xin Tong, Hongqin Gao, Ruike Lu, Xincheng Huang, Ruochun Guo, Junhong Chen, Jie Zhu, Zhe Zhang, Na Liu, Zhangwei Xie, Xiaman Wang, Le Qi, Yumei Li, Liang Xiao, Shaoqiao Zhang, Xin Jin, Xun Xu, Huanming Yang, Jian Wang, Fangqing Zhao, Huijue Jia, Karsten Kristiansen, Tao Zhang, Lilan Hao, Lan Zhu, Chen Chen",
-      "journal": "Nature Genetics",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41588-026-02788-4",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-15T23:06:44.396695+00:00"
-    },
-    {
-      "doi": "10.1038/s41575-026-01260-2",
-      "title": "The exposome and inflammatory bowel disease: a framework for primary and primordial prevention",
-      "authors": "Manasi Agrawal, Vishal Midya, Alvise Vianello, Damaskini Valvi, Gilaad G. Kaplan, Jean-Frederic Colombel",
-      "journal": "Nature Reviews Gastroenterology & Hepatology",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1038/s41575-026-01260-2",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41538-026-01174-y",
-      "title": "Sex-associated gut microbiome and host transcriptome responses to dietary phytochemicals in Drosophila",
-      "authors": "Litzy Yazmin Alvarado-Mata, Andrea Esthefania Hernández-Valles, Gabriela Martínez-Machado, Juan Gerardo Flores-Iga, Preeti Kayastha, Carlos Lopez-Ortiz, Padma Nimmakayala, Nagamani Balagurusamy, Umesh K. Reddy",
-      "journal": "npj Science of Food",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41538-026-01174-y",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41522-026-01094-5",
-      "title": "Signatures of the wild: seasonal variation of microbiome and diet in the mountain roaming semi-domesticated mithun, Bos frontalis",
-      "authors": "Yanfei Geng, Bianca R. P. Brown, Shengtao Gao, Qiaoshun Yan, Lu Ma, Jianchu Xu, Dengpan Bu",
-      "journal": "npj Biofilms and Microbiomes",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41522-026-01094-5",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-77838-w",
-      "title": "BEAR-GRN: Systematic assessment of single-cell multi-omics-based gene regulatory network inference methods",
-      "authors": "Karamveer Karamveer, Eric Moeller, Hannah Valensi, Ewura-Esi Manful, Yasin Uzun",
-      "journal": "Nature Communications",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-77838-w",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c06509",
-      "title": "Beyond Blood and Urine: Decoding the Human Chemical Exposome across Matrices and Time",
-      "authors": "Adrià Sunyer-Caldú",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c06509",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c05073",
-      "title": "Beyond Inhalation: Air as an Integrative Matrix for Exposome Research",
-      "authors": "Krystal J. Godri Pollitt",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-09-18",
-      "year": "2026",
-      "tags": [
-        "Exposomics"
-      ],
-      "groups": [
-        "exposomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c05073",
-      "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
