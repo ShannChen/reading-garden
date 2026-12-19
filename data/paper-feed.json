@@ -1,12 +1,46 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T23:45:10.454801+00:00",
+  "checkedAt": "2026-12-19T08:07:24.009364+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s44324-026-00154-w",
+      "title": "Gut microbiome heat stress and metabolic health in the context of climate change and noncommunicable diseases",
+      "authors": "Nurshad Ali",
+      "journal": "npj Metabolic Health and Disease",
+      "published": "2026-12-19",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s44324-026-00154-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-19T08:07:24.009364+00:00"
+    },
+    {
+      "doi": "10.1038/s41598-026-85005-w",
+      "title": "Proteomic analysis of otolith matrix complexity",
+      "authors": "Marta Kalka, R. Grzywa, K. Bielak, M. Wojtas, A. Zoglowek, J. Stolarski, A. Ożyhar, Piotr Dobryszycki",
+      "journal": "Scientific Reports",
+      "published": "2026-12-19",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-85005-w",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-19T08:07:24.009364+00:00"
+    },
     {
       "doi": "10.1038/s42255-026-01666-x",
       "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
@@ -12340,108 +12374,6 @@
       "link": "https://doi.org/10.1038/s41598-026-72335-y",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-72042-8",
-      "title": "Long-read sequencing of rectal swabs in Rwandan children shows links between gut microbiota composition and malnutrition-associated variables",
-      "authors": "Johan Ringlander, Maria E. Andersson, Albert Ndagijimana, Theogene Dusingizimana, Torbjörn Lind, Kristina Elfving",
-      "journal": "Scientific Reports",
-      "published": "2026-09-19",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-72042-8",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-68655-8",
-      "title": "A diet containing Moringa oleifera alters the goat rumen microbiome and improves animal performance: an insight into bacteria, ciliates and rumen anaerobic fungi",
-      "authors": "Chitra Nehra, Minal Bhure, Tejas Shah, Ramesh Pandit, Niteen V. Patil, Ashutosh K. Patel, Subhash Kachhawaha, Ram N. Kumawat, Madhvi Joshi, Chaitanya G. Joshi",
-      "journal": "Scientific Reports",
-      "published": "2026-09-19",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-68655-8",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-65565-7",
-      "title": "Pathophysiological insights into ACO2-related inherited disorders through combined functional and multi-omic analyses of ACO2 patient-derived fibroblasts",
-      "authors": "Cléis Beaulieu, Aymane Bouzidi, Cinzia Bocca, Ismail Gouiza, Naïg Gueguen, Valérie Desquiret-Dumas, Béatrice Vary, Majida Charif, Magalie Barth, Morgane Le Mao, Florence Pascaretti-Grizon, Adélie Mellinger, Nolwenn Bounaix, Delphine Prunier-Mirebeau, Salim Khiati, Marco Spinazzi, Arnaud Chevrollier, Olivier R. Baris, Guy Lenaers",
-      "journal": "Scientific Reports",
-      "published": "2026-09-19",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-65565-7",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-62749-z",
-      "title": "Dietary prevention of undernutrition reduces intestinal inflammation associated with an anti-inflammatory profile of gut microbiota in a preclinical model",
-      "authors": "Mathilde Leboutte, Élise Rebollo, Chloé Pangault, David Ribet, Charlène Guérin, Christine Bôle-Feysot, Magali Monnoye, Philippe Gérard, Guillaume Savoye, Rachel Marion-Letellier",
-      "journal": "Scientific Reports",
-      "published": "2026-09-19",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-62749-z",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41540-026-00826-9",
-      "title": "Computational multi-omics integration in neurocognitive disorders from machine learning to graph-based approaches",
-      "authors": "Fatemeh Vafaee Sharbaf, Fereshteh Noroozi Tiyoula, Zahra Salehi, Avisa Fallah, Hamid Mostafavi Abdolmaleky, Kaveh Kavousi",
-      "journal": "npj Systems Biology and Applications",
-      "published": "2026-09-19",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41540-026-00826-9",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-77675-x",
-      "title": "Extending single-cell proteomics from HeLa to small primary human immune cells",
-      "authors": "Ivo A. Hendriks, Sara C. Buch-Larsen, Martin Rykær, Maico Y. Lechner, Anders H. Kverneland, Tabiwang N. Arrey, Daniel Hermanson, Eugen Damoc, Jesper V. Olsen",
-      "journal": "Nature Communications",
-      "published": "2026-09-19",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-77675-x",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
 }
