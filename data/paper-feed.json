@@ -1,12 +1,31 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T23:11:18.188576+00:00",
+  "checkedAt": "2026-12-20T08:25:38.465899+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41538-026-01342-0",
+      "title": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation",
+      "authors": "Elahesadat Hosseini, Farzad Mohammadi, Ismail Fliss",
+      "journal": "npj Science of Food",
+      "published": "2026-12-20",
+      "year": "2026",
+      "tags": [
+        "Microbiome",
+        "Multiomics"
+      ],
+      "groups": [
+        "metabolomics",
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01342-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-20T08:25:38.465899+00:00"
+    },
     {
       "doi": "10.1038/s44324-026-00154-w",
       "title": "Gut microbiome heat stress and metabolic health in the context of climate change and noncommunicable diseases",
@@ -12338,42 +12357,6 @@
       "link": "https://doi.org/10.1038/s41467-026-77928-9",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-72429-7",
-      "title": "Kynurenine-to-tryptophan ratio and inflammatory cytokines in people living with HIV from a metabolomic perspective",
-      "authors": "Fitri Fadhilah, Agnes Rengga Indrati, Sumartini Dewi, Prayudi Santoso",
-      "journal": "Scientific Reports",
-      "published": "2026-09-20",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-72429-7",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-72335-y",
-      "title": "Integrated multi-omics analyses reveal the role of PAXX in colorectal cancer progression and the tumor immune microenvironment",
-      "authors": "Jinzhong Cao, Zijing Wang, Xi Luo, Shaohua Hou, Xi Chen, Peng Yuan, Zhanyuan Sun, Shuai Zhang, Cunlin Li, Tao Jiang, Hai Li",
-      "journal": "Scientific Reports",
-      "published": "2026-09-20",
-      "year": "2026",
-      "tags": [
-        "Proteomics",
-        "Multiomics"
-      ],
-      "groups": [
-        "proteomics",
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-72335-y",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
     }
   ]
 }
