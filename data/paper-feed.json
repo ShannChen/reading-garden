@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T09:11:03.329856+00:00",
+  "checkedAt": "2026-12-21T22:07:54.715509+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -29,6 +29,40 @@
       "firstSeen": "2026-12-21T09:11:03.329856+00:00"
     },
     {
+      "doi": "10.1038/s41575-026-01301-w",
+      "title": "From fundamental knowledge to clinical research: intertwined steps forward in the gut microbiome",
+      "authors": "Nicola Segata, Gianluca Ianiro",
+      "journal": "Nature Reviews Gastroenterology & Hepatology",
+      "published": "2026-12-21",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41575-026-01301-w",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-21T22:07:54.715509+00:00"
+    },
+    {
+      "doi": "10.1038/s41538-026-01326-0",
+      "title": "Miscanthus lutarioriparius-derived xylo-oligosaccharides ameliorate T-2 toxin-induced lipid metabolism disorders and remodel the gut microbiota",
+      "authors": "Yi Xie, Liu Xu, Zizhuo Huang, Yuanyuan Zhu, Xiangyan Liu, Jianyu Qu, Xiaohong Xie, Yanbin Ding, Ruimin Ren, Shuiping Liu, Sisi Yan, Chuan Zhou, Rongfang Li, Yulong Yin, Lixin Wen, Ji Wang",
+      "journal": "npj Science of Food",
+      "published": "2026-12-21",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01326-0",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-21T22:07:54.715509+00:00"
+    },
+    {
       "doi": "10.1038/s41538-026-01305-5",
       "title": "Unraveling the molecular basis of flavor differences across grades of Hehong black tea via metabolomics and molecular docking",
       "authors": "Yi Huang, Min Lin, Yingxuan Ye, Shenglan Luo, Yudi Gan, Chunpeng Wan, Huihua Cao, Shuhong Lin, Fahong Wang, Jinyin Chen, Zhonghua Liu, Mingxi Li, Jian Ouyang",
@@ -44,6 +78,23 @@
       "link": "https://doi.org/10.1038/s41538-026-01305-5",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-21T09:11:03.329856+00:00"
+    },
+    {
+      "doi": "10.1038/s41538-026-01304-6",
+      "title": "From non-targeted profiling to regulatory-relevant evidence: a tiered, multi-omics decision framework for cultivated meat safety",
+      "authors": "Kyung Seob Kim, Seoyoung Heo",
+      "journal": "npj Science of Food",
+      "published": "2026-12-21",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01304-6",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-21T22:07:54.715509+00:00"
     },
     {
       "doi": "10.1038/s43856-026-02040-4",
@@ -2819,6 +2870,23 @@
       "link": "https://doi.org/10.1016/j.chom.2026.11.003",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-11-24T23:31:29.495585+00:00"
+    },
+    {
+      "doi": "10.1016/j.cels.2026.101817",
+      "title": "Unraveling drug-resistant proteotypes through phenotype-resolved proteomics of single-cell-derived colonies",
+      "authors": "Di Qin, Ridhima Das, Simon Schallenberg, Kristoffer Riecken, Ingeborg Tinhofer, Fabian Coscia",
+      "journal": "Cell Systems",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1016/j.cels.2026.101817",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-21T22:07:54.715509+00:00"
     },
     {
       "doi": "10.1016/j.celrep.2026.118443",
