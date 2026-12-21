@@ -1,12 +1,50 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T23:42:04.393690+00:00",
+  "checkedAt": "2026-12-21T09:11:03.329856+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s41598-026-67072-1",
+      "title": "Multi-omics insights on the disease trajectory linking COPD and lung cancer",
+      "authors": "Liangyuan Chen, Yiqing Xie, Chenlu Zhu, Yawen Xu, Chong Li, Jun Zhou",
+      "journal": "Scientific Reports",
+      "published": "2026-12-21",
+      "year": "2026",
+      "tags": [
+        "Metabolomics",
+        "Proteomics",
+        "Multiomics"
+      ],
+      "groups": [
+        "metabolomics",
+        "proteomics",
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41598-026-67072-1",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-21T09:11:03.329856+00:00"
+    },
+    {
+      "doi": "10.1038/s41538-026-01305-5",
+      "title": "Unraveling the molecular basis of flavor differences across grades of Hehong black tea via metabolomics and molecular docking",
+      "authors": "Yi Huang, Min Lin, Yingxuan Ye, Shenglan Luo, Yudi Gan, Chunpeng Wan, Huihua Cao, Shuhong Lin, Fahong Wang, Jinyin Chen, Zhonghua Liu, Mingxi Li, Jian Ouyang",
+      "journal": "npj Science of Food",
+      "published": "2026-12-21",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41538-026-01305-5",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-21T09:11:03.329856+00:00"
+    },
     {
       "doi": "10.1038/s43856-026-02040-4",
       "title": "Temporal multiomics features outperform frontier large language models (LLMs) for Alzheimer’s disease blood biomarker discovery",
@@ -12341,108 +12379,6 @@
       ],
       "link": "https://doi.org/10.1038/s41522-026-01150-0",
       "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s42255-026-01614-9",
-      "title": "Gut microbiome maturation in early childhood interacts with host genetics to predict type 1 diabetes risk",
-      "authors": "Danyue Dong, Aaron M. Walsh, Tommi Vatanen, George Weingart, Mondher Khdhiri, Meir J. Stampfer, Kendra Vehik, Eric A. Franzosa, Curtis Huttenhower, Dong D. Wang, The TEDDY Study Group, Colorado Clinical Center, Marian Rewers, Kimberly Bautista, Judith Baxter, Daniel Felipe-Morales, Brigitte I. Frohnert, Marisa Stahl, Patricia Gesualdo, Michelle Hoffman, Randi Johnson, Rachel Karban, Edwin Liu, Jill Norris, Holly O’Donnell, Andrea Steck, Kathleen Waugh, Finland Clinical Center, Jorma Toppari, Olli G. Simell, Annika Adamsson, Suvi Ahonen, Mari Åkerlund, Sirpa Anttila, Leena Hakola, Sanni Heikura, Tiia Honkanen, Heikki Hyöty, Jorma Ilonen, Saori Itoshima, Sanna Jokipuu, Taru Karjalainen, Leena Karlsson, Pieta Kemppainen, Jukka Kero, Marika Korpela, Jaakko J. Koskenniemi, Miia Kähönen, Mikael Knip, Minna-Liisa Koivikko, Katja Kokkonen, Merja Koskinen, Mirva Koreasalo, Kalle Kurppa, Salla Kuusela, Jarita Kytölä, Jutta Laiho, Tiina Latva-aho, Siiri Leisku, Laura Leppänen, Katri Lindfors, Maria Lönnrot, Elina Mäntymäki, Markus Mattila, Maija E. Miettinen, Teija Mykkänen, Tiina Niininen, Sari Niinistö, Noora Nurminen, Sami Oikarinen, Hanna-Leena Oinas, Paula Ollikainen, Zhian Othmani, Sirpa Pohjola, Jenna Rautanen, Mia Rein, Minna Romo, Juulia Rönkä, Nelli Rönkä, Noora Ruotsalainen, Satu Simell, Päivi Tossavainen, Mari Vähä-Mäkilä, Eeva Varjonen, Riitta Veijola, Irene Viinikangas, Suvi M. Virtanen, Georgia/Florida Clinical Center, Richard McIndoe, Desmond Schatz, Diane Hopkins, Michael Haller, Melissa Gardiner, Ashok Sharma, Laura Jacobsen, Percy Gordon, Jennifer Hosford, Germany Clinical Center, Anette G. Ziegler, Ezio Bonifacio, Cigdem Sanverdi, Anja Heublein, Sandra Hummel, Annette Knopff, Melanie Köger, Sibylle Koletzko, Claudia Ramminger, Roswith Roth, Jennifer Schmidt, Marlon Scholz, Joanna Stock, Katharina Warncke, Lorena Müller, Christiane Winkler, Sweden Clinical Center, Åke Lernmark, Daniel Agardh, Carin Andrén Aronsson, Rasmus Bennet, Corrado Cilio, Susanne Dahlberg, Malin Goldman Tsubarah, Emelie Ericson-Hallström, Lina Fransson, Emina Halilovic, Susanne Hyberg, Berglind Jonsdottir, Naghmeh Karimi, Helena Elding Larsson, Markus Lundgren, Jessica Melin, Kobra Rahmati, Anita Ramelius, Falastin Salami, Anette Sjöberg, Evelyn Tekum Amboh, Carina Törn, Terese Wiktorsson, Eva Andersson, Marie Andersson Turpeinen, Rawya Antar, Maria Ask, Jenny Bremer, Sylvia Bianconi Svensson, Ulla-Marie Carlsson, Magdalena Delikat Kulinski, Annika Fors, Ulla Fält, Thomas Gard, Joanna Gerardsson, Monika Hansen, Anna Hansson, Carina Hansson, Gertie Hansson, Elin M. Hård af Segerstad, Hanna Jisser, Fredrik Johansen, Linda Jonsson, Silvija Jovic, Sigrid Lenrick Forss, Barbro Lernmark, Marielle Lindström, Maria Markan, Theodosia Massadakis, Marlena Maziarz, Zeliha Mestan, Maria Månsson Martinez, Caroline Nilsson, Emma Nilsson, Yohanna Nordh, Karin Ottosson, Sara Rang, Anna Rosenquist, Monika Sedig Järvirova, Sara Sibthorpe, Birgitta Sjöberg, Ulrika Swartling, Erika Trulsson, Ulrika Ulvenhag, Anne Wallin, Ingrid Wigheden, Åsa Wimar, Sofie Åberg, Washington Clinical Center, William A. Hagopian, Michael Killian, Claire Cowen Crouch, Jennifer Skidmore, Ben Kim, Cody McCall, Arlene Meyer, Jared Radtke, Shreya Roy, Pennsylvania Satellite Center, Dorothy Becker, Margaret Franciscus, MaryEllen Dalmagro-Elias Smith, Ashi Daftary, Mary Beth Klein, Chrystal Yates, Data Coordinating Center, Jeffrey P. Krischer, Rajesh Adusumali, Sarah Austin-Gonzalez, Maryouri Avendano, Sandra Baethke, Brant Burkhardt, Martha Butterworth, Nicholas Cadigan, Joanna Clasen, Kevin Counts, Laura Gandolfo, Jennifer Garmeson, Veena Gowda, Shu Liu, Xiang Liu, Kristian Lynch, Jamie Malloy, Lazarus Mramba, Cristina McCarthy, Hemang M. Parikh, Cassandra Remedios, Chris Shaffer, Susan Smith, Noah Sulman, Roy Tamura, Dena Tewey, Henri Thuma, Michael Toth, Ulla Uusitalo, Ponni Vijayakandipan, Melissa Wroble, Jimin Yang, Kenneth Young, Michael Abbondondolo, Lori Ballard, Rasheedah Brown, David Cuthbertson, Stephen Dankyi, Christopher Eberhard, Steven Fiske, David Hadley, Kathleen Heyman, Belinda Hsiao, Christina Karges, Francisco Perez Laras, Hye-Seung Lee, Qian Li, Colleen Maguire, Wendy McLeod, Aubrie Merrell, Steven Meulemans, Jose Moreno, Ryan Quigley, Laura Smith, Autoantibody Reference Laboratories, Liping Yu, Dongmei Miao, Kathleen Gillespie, Kyla Chandler, Olivia Pearce, Sarah Stollery, Elinor Balch, Hanah Batholomew, Zahra Hashmi, Genetics Laboratory, Stephen S. Rich, Wei-Min Chen, Suna Onengut-Gumuscu, Emily Farber, Rebecca Roche Pickin, Jonathan Davis, Jordan Davis, Dan Gallo, Jessica Bonnie, Paul Campolieto, HLA Reference Laboratory, William Hagopian, Henry Erlich, Steven J. Mack, Anna Lisa Fear, Metagenomics and Microbiome Laboratory, Joseph F. Petrosino, Richard E. Lloyd, Nadim J. Ajami, Tulin Ayvaz, Tonya Bauch, Harshavardhan Doddapaneni, Richard Gibbs, Rachel Hirsch, Kristi L. Hoffman, Hanna Houston, Diane S. Hutchinson, Sara Javornik Cregeen, Elizabeth Laval, Lenka Kusic, Ginger Metcalf, Hannah Moreno, Donna Muzny, Jacqueline L. O’Brien, Katelyn Payne, Ashlie Renner, Lauren Riley, Matthew C. Ross, Daniel P. Smith, Anil Surathu, Auriole Tamegnon, Xiangjun Tian, Michael Tisza, Nguyen Truong, Li Wang, Matthew C. Wong, Eduardo Zavala, Repository, Chris Deigan, Ricky Schrock, Polina Malone, Sandra Ke, Niveen Mulholland, Project Scientist, Beena Akolkar, Other contributors, Thomas Briese, Todd Brusko, Teresa Buckner, Suzanne Bennett Johnson, Eoin McKinney, Tomi Pastinen, Steffen Ullitz Thorsen, Eric Triplett",
-      "journal": "Nature Metabolism",
-      "published": "2026-09-21",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s42255-026-01614-9",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-72045-5",
-      "title": "Integration of multi-omics and machine learning reveals sodium overload related molecular subtypes and biomarkers in sepsis",
-      "authors": "Lisan Cui, Min Han, Zongshuai Wang, Dejian Zhang, Bo Wang, Leilei Zhang, Shen Li, Xue Zhang",
-      "journal": "Scientific Reports",
-      "published": "2026-09-21",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-72045-5",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41597-026-08317-6",
-      "title": "The m6A epitranscriptomic landscape of Setaria viridis and the domesticated foxtail millet (S. italica)",
-      "authors": "Hongyan Chang, Liqiang Xie, Xuming Zhou, Jinfeng Chen, Juan Du",
-      "journal": "Scientific Data",
-      "published": "2026-09-21",
-      "year": "2026",
-      "tags": [
-        "Epitranscriptomics"
-      ],
-      "groups": [
-        "epitranscriptomics"
-      ],
-      "link": "https://doi.org/10.1038/s41597-026-08317-6",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41596-026-01427-w",
-      "title": "Tissue expansion mass spectrometry imaging (TEMI) for high-spatial-resolution multiomics molecular mapping",
-      "authors": "Hua Zhang, Lang Ding, Thao Duong, Kendra G. Selby, Wan-Jo Lee, Amy Hu, Haiyan Lu, Paul W. Tillberg, Meng Wang, Lingjun Li",
-      "journal": "Nature Protocols",
-      "published": "2026-09-21",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41596-026-01427-w",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41582-026-01266-z",
-      "title": "The emerging role of microbiota in neuro-oncology",
-      "authors": "Golnaz Morad, Rebecca A. Soto, Nadim J. Ajami, Sherise D. Ferguson, Jennifer A. Wargo",
-      "journal": "Nature Reviews Neurology",
-      "published": "2026-09-21",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41582-026-01266-z",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-77928-9",
-      "title": "Five-country analysis of geographic and dietary drivers of gut microbiome composition and genomic variation",
-      "authors": "Lora Khatib, Renee Oles, Alejandra Ríos Hernández, Tyler Myers, Jianshu Zhao, Megha Kumar, Ana Laroya, Veronica Tolosa-Enguis, Nobuko Matsunami, Daisuke Suzuki, Nodoka Chiba, Katharine E. Gilbert, Promi Das, Jon G. Sanders, Lucas Patel, Nicole Litwin, Brent Nowinski, Amanda Birmingham, Sawyer Farmer, Caitriona Brennan, MacKenzie Bryant, Caitlin Tribelhorn, Karenina Sanders-Bodai, Charles Cowart, Oliver Nizet, Edgar A. Diaz, Patrick Veiga, Sudarshan A. Shetty, Jan Knol, Christophe Lay, Hana Koutnikova, Soline Chaumont, Julien Tap, Aurélie Cotillard, Muriel Derrien, Manolo Laiola, Antonio González, Armando R. Tovar, Nimbe Torres, Yolanda Sanz, Takuji Yamada, Daniel McDonald, Se Jin Song, Andrew Bartko, Rob Knight",
-      "journal": "Nature Communications",
-      "published": "2026-09-21",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-77928-9",
-      "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
