@@ -1,12 +1,30 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T09:11:05.175346+00:00",
+  "checkedAt": "2026-12-22T20:27:32.057601+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1038/s44433-026-00023-8",
+      "title": "AI-based calf diarrhea prediction using gut microbiome and metabolome data",
+      "authors": "Jae-Yun Lee, Hae-In Joe, Tae Woong Whon, Hyun Sik Kim, Jin-Woo Bae",
+      "journal": "npj Veterinary Sciences",
+      "published": "2026-12-22",
+      "year": "2026",
+      "tags": [
+        "Metabolomics",
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s44433-026-00023-8",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
+    },
     {
       "doi": "10.1038/s41598-026-84142-6",
       "title": "Betaine-mediated amelioration of artificial sweetener-induced gut microbiota dysbiosis and associated neurobehavioural alterations",
@@ -42,6 +60,74 @@
       "link": "https://doi.org/10.1038/s41598-026-80544-8",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-22T09:11:05.175346+00:00"
+    },
+    {
+      "doi": "10.1038/s41514-026-00626-9",
+      "title": "Spatially resolved proteomics reveals zonally structured transcriptome–proteome decoupling in the aging human adrenal cortex",
+      "authors": "Guanxiong Ding, Yangyang Xu, Ting Guo, Yichen Dai, Chenchen Feng",
+      "journal": "npj Aging",
+      "published": "2026-12-22",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1038/s41514-026-00626-9",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-81255-4",
+      "title": "Rewilded cattle adapt to a browser-grazer lifestyle through microbiome plasticity",
+      "authors": "Jeffrey P. Tingley, Thea O. Andersen, Kristin E. Low, Liam Mihalynuk, Shawn Quick, Deb Masso, Xiaohui Xing, Nic Jujihara, Emily Knudson-Goerner, Naomi Hanna, Leeann Klassen, Ianina Altshuler, Changxi Li, Greta Reintjes, Stephanie A. Terry, Tony Montina, Tim A. McAllister, Trushar R. Patel, Alisdair B. Boraston, Live H. Hagen, Phillip B. Pope, D. Wade Abbott",
+      "journal": "Nature Communications",
+      "published": "2026-12-22",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-81255-4",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-80864-3",
+      "title": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
+      "authors": "Stefan Prodic, Alice Cleynen, Shafi Mahmud, Akanksha Srivastava, Agin Ravindran, Madhu Kanchi, Arash Hajizadeh Dastjerdi, Aditya J. Sethi, Miona Ćorović, Ronit Jain, Marco Guarnacci, Gabriela Santos-Rodriguez, Helaine Graziele Santos Vieira, Thomas Preiss, Robert J. Weatheritt, Rippei Hayashi, Gaetan Burgio, Nicole M. Martinez, Nikolay E. Shirokikh, Eduardo Eyras",
+      "journal": "Nature Communications",
+      "published": "2026-12-22",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-80864-3",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
+    },
+    {
+      "doi": "10.1038/s41467-026-80637-y",
+      "title": "Decoding autosomal random monoallelic expression in mouse olfactory sensory neurons by allele-specific single-cell multi-omic sequencing",
+      "authors": "Tingting Huang, Jing Tan, Jiawen Yang, Peiyu Shi, Weixing Zhang, Wasiyu Yuan, Yage Nie, Yicong Xu, Xinhui Li, Yiheng Li, Qing Ma, Guan-Zheng Luo, Jin Xu",
+      "journal": "Nature Communications",
+      "published": "2026-12-22",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1038/s41467-026-80637-y",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
     },
     {
       "doi": "10.1038/s41598-026-67072-1",
@@ -2260,6 +2346,23 @@
       "firstSeen": "2026-12-02T05:55:13.665296+00:00"
     },
     {
+      "doi": "10.1016/j.ymthe.2026.12.015",
+      "title": "A small molecule activates mRNA m6A methylation and suppresses genome instability in vivo",
+      "authors": "Zihan Wang, Zhaoping Zheng, Yuhe Li, Dingkun Jiang, Xinkang Sheng, Xue Shen, Ziteng Miao, Yuanfeng Zhang, Xinyu Ye, Nenghui Pan, Huili Huang, Yiming Xu, Qizhi Luo, Yuan Li, Shan Xiao",
+      "journal": "Molecular Therapy",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1016/j.ymthe.2026.12.015",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
+    },
+    {
       "doi": "10.1016/j.xplc.2026.102254",
       "title": "A robust chemical proteomics approach reveals calcium-dependent dynamic protein ADP-ribosylation in plant cells",
       "authors": "Yang Li, Jinyu Fu, Wenyang Zhang, Qilong Yang, Ziyan Li, Xiuchan Yang, Yixuan Ye, Wanshan Li, Zhonghui Zhang, Chengwei Yang, Shijuan Yan, Jianbin Lai",
@@ -2532,6 +2635,23 @@
       "firstSeen": "2026-12-04T08:39:19.227752+00:00"
     },
     {
+      "doi": "10.1016/j.molcel.2026.11.024",
+      "title": "ERα controls the epitranscriptome of breast cancer as an RNA-binding protein",
+      "authors": "Nimmy Mohan, Adrianna Dabrowska, Isabelle Liu, Vishvak Subramanyam, Conner J. Robinson, Lingjie Zheng, Lingru Xue, Hao G. Nguyen, Yichen Xu, Duygu Kuzuoglu-Ozturk, Davide Ruggero",
+      "journal": "Molecular Cell",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1016/j.molcel.2026.11.024",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
+    },
+    {
       "doi": "10.1016/j.molcel.2026.11.013",
       "title": "Unfolded proteins drive m6A-dependent paraspeckle collapse to facilitate RNA export",
       "authors": "Xiang Sun, Jingwen Shao, Zehong Wu, Xiaojun Ma, Zhijun Ren, Xi Wan, Xiang Huang, Wenbing Guo, Yan Chen, Wenrui Jiang, Zhengyin Wang, Qingping Jiang, Song Gao, Yixian Cun, Jinkai Wang",
@@ -2787,6 +2907,23 @@
       "link": "https://doi.org/10.1016/j.devcel.2026.11.004",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-10T08:53:56.565097+00:00"
+    },
+    {
+      "doi": "10.1016/j.crmeth.2026.101708",
+      "title": "ProtFI, an efficient frailty-trained proteomics-based biomarker of aging, robustly predicts age-related decline",
+      "authors": "Swier Garst, Lieke Kuiper, Erik van den Akker, Niels van den Berg, Mohsen Ghanbari, Simon Mooijaart, Marian Beekman, Marcel Reinders, P. Eline Slagboom, Joyce van Meurs",
+      "journal": "Cell Reports Methods",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Proteomics"
+      ],
+      "groups": [
+        "proteomics"
+      ],
+      "link": "https://doi.org/10.1016/j.crmeth.2026.101708",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-22T20:27:32.057601+00:00"
     },
     {
       "doi": "10.1016/j.crmeth.2026.101695",
