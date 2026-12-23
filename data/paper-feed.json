@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T08:54:08.073537+00:00",
+  "checkedAt": "2026-12-23T20:00:09.001581+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -2686,6 +2686,23 @@
       "firstSeen": "2026-11-11T21:27:39.656749+00:00"
     },
     {
+      "doi": "10.1016/j.medj.2026.101388",
+      "title": "Metabolomic aging clocks: Unraveling disease associations and modifiable risk factors",
+      "authors": "Chunnan Li, Frank B. Hu, Liming Liang",
+      "journal": "Med",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.medj.2026.101388",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-23T20:00:09.001581+00:00"
+    },
+    {
       "doi": "10.1016/j.isci.2026.118400",
       "title": "Air pollutant multiomics improves functional annotation of SNPs associated with lung disease",
       "authors": "Hope A. Townsend, Sarah K. Sasse, Shu Yi Liao, Anthony N. Gerber, Robin D. Dowell, Arnav Gupta",
@@ -2992,6 +3009,23 @@
       "link": "https://doi.org/10.1016/j.cmet.2026.10.014",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-11-17T22:29:18.195868+00:00"
+    },
+    {
+      "doi": "10.1016/j.chom.2026.11.015",
+      "title": "Circadian disruption drives metabolic dysfunction-associated steatotic liver disease through a gut microbiota-bile acid-incretin axis",
+      "authors": "Dekai Zheng, Zhixin Fang, Xuelian Gao, Changhao Cheng, Xun Wang, Ting Zhang, Xiaowu Bai, Tao Zuo, Yinghong Zhu, Xianhui Qin, Kangsen Yang, Xianglian Cai, Yuchuan Chen, Routing Wang, Ziyan Wang, Sheng Shen, Zhixian Lan, Huapeng Lin, Jun Yu, Jian Sun",
+      "journal": "Cell Host & Microbe",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.chom.2026.11.015",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-23T20:00:09.001581+00:00"
     },
     {
       "doi": "10.1016/j.chom.2026.11.007",
