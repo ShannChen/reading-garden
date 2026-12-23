@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T20:27:32.057601+00:00",
+  "checkedAt": "2026-12-23T08:54:08.073537+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -12415,23 +12415,6 @@
       "link": "https://doi.org/10.1021/acs.est.6c02272",
       "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41698-026-01690-w",
-      "title": "Author Correction: Microbiome and biofilm insights from normal vs tumor tissues in Thai colorectal cancer patients",
-      "authors": "Pirada Yincharoen, Auemphon Mordmuang, Tachpon Techarang, Panus Tangngamsakul, Panchaphon Kaewubon, Paijit Atipairin, Sorawat Janwanitchasthaporn, Lavanya Goodla, Kulwadee Karnjana",
-      "journal": "npj Precision Oncology",
-      "published": "2026-09-23",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41698-026-01690-w",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-15T23:06:44.396695+00:00"
     }
   ]
 }
