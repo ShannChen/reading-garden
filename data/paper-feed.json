@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T08:59:36.951796+00:00",
+  "checkedAt": "2026-12-24T20:01:37.603127+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -3196,6 +3196,91 @@
       "link": "https://doi.org/10.1016/j.celrep.2026.118337",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-01T04:46:44.769970+00:00"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.040",
+      "title": "The gut microbiome: A window to the cancer-bearing host",
+      "authors": "Arielle Elkrief, Bertrand Routy",
+      "journal": "Cell",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.cell.2026.11.040",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-24T20:01:37.603127+00:00"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.029",
+      "title": "Habitat for immunity: How the gut environment shapes long-lived IgA responses to microbiota versus enteropathogens",
+      "authors": "Jennifer L. Gommerman, Andrea Reboldi, Oliver Pabst",
+      "journal": "Cell",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.cell.2026.11.029",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-24T20:01:37.603127+00:00"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.09.048",
+      "title": "A microbiome-bile acid axis mediates protection from chronic liver disease in females",
+      "authors": "Mengci Li, Junliang Kuang, Tianlu Chen, Keke Ding, Yuanyuan Chen, Fuxin Jiao, Yang Li, Peiyang Luo, Linyu Xia, Huiheng Zhang, Jieyi Wang, Dan Zheng, Mingliang Zhao, Tao Sun, Xiaowen Chao, Yuhuai Guo, Min Zhu, Yimin Sun, Xixi Xia, Kun Ge, Chun Qu, Changliang Yao, Guoxiang Xie, Kejun Zhou, Panayiotis Louca, Cristina Menni, Aihua Zhao, Qihao Guo, Xinjian Wan, Lu Zhang, Guang Ji, Jian Zhou, Cheng Hu, Weiping Jia, Xiaojiao Zheng, Wei Jia",
+      "journal": "Cell",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.cell.2026.09.048",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-10-19T15:43:35.694028+00:00"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.09.013",
+      "title": "Gut microbiota primes stroke severity via the AHR in intestinal dendritic cells",
+      "authors": "Rosa Delgado Jiménez, Alexandria Ruggles, Mujeeb Adekunle Adedokun, Adam Sorbie, Diana Fink, Samuele Laudani, Alba Simats, Yufei He, Vanessa Pahl, Laura Díaz-Marugán, Morten Voss, Kartikeya Singh, Miquel Lledós, Olga Carofiglio, Philip Melton, Kelsey Pinkham, Alessio Ricci, Stefan Roth, Rebecca Sadler, Svetlina Khayat, Seyedeh Maryam Mousavi, Thanos Tsaktanis, Ann-Marie Tobinski, Carolin Walter, Caspar Ohnmacht, Jochen Huehn, Johannes Herkel, Antonella Carambia, Luisa Klotz, Mathias Gelderblom, Veit Rothhammer, Tommy Regen, Jürgen Bernhagen, Michael Gigl, Michael Zimmermann, Israel Fernandez-Cadenas, Lorenz Hirt, Michael Delacher, Arthur Liesz, Corinne Benakis",
+      "journal": "Cell",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.cell.2026.09.013",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-24T20:01:37.603127+00:00"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.09.009",
+      "title": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort",
+      "authors": "Lu Yang, Vaidhvi Singh, Brent J. Gawey, Jason P. Sinnwell, Stephen Johnson, Elle C. Billings, Trena M. Van Gorp, Jonathan J. Harrington, Michael Q. Slama, Lisa M. Till, Manavjot Singh, Thoshik R. Samineni, Mojun Zhu, Krishna R. Kalari, Gianrico Farrugia, Jun Chen, Ruben A.T. Mars, Purna C. Kashyap",
+      "journal": "Cell",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.cell.2026.09.009",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-24T20:01:37.603127+00:00"
     },
     {
       "doi": "10.1038/s41598-026-82189-z",
@@ -11450,23 +11535,6 @@
       "link": "https://doi.org/10.1016/j.cell.2026.09.051",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-21T18:45:27.550893+00:00"
-    },
-    {
-      "doi": "10.1016/j.cell.2026.09.048",
-      "title": "A microbiome-bile acid axis mediates protection from chronic liver disease in females",
-      "authors": "Mengci Li, Junliang Kuang, Tianlu Chen, Keke Ding, Yuanyuan Chen, Fuxin Jiao, Yang Li, Peiyang Luo, Linyu Xia, Huiheng Zhang, Jieyi Wang, Dan Zheng, Mingliang Zhao, Tao Sun, Xiaowen Chao, Yuhuai Guo, Min Zhu, Yimin Sun, Xixi Xia, Kun Ge, Chun Qu, Changliang Yao, Guoxiang Xie, Kejun Zhou, Panayiotis Louca, Cristina Menni, Aihua Zhao, Qihao Guo, Xinjian Wan, Lu Zhang, Guang Ji, Jian Zhou, Cheng Hu, Weiping Jia, Xiaojiao Zheng, Wei Jia",
-      "journal": "Cell",
-      "published": "2026-10",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1016/j.cell.2026.09.048",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-19T15:43:35.694028+00:00"
     },
     {
       "doi": "10.1016/j.cell.2026.09.043",
