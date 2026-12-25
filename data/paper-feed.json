@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T20:01:37.603127+00:00",
+  "checkedAt": "2026-12-25T00:23:01.029776+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -2361,6 +2361,23 @@
       "link": "https://doi.org/10.1016/j.ymthe.2026.12.015",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-22T20:27:32.057601+00:00"
+    },
+    {
+      "doi": "10.1016/j.xplc.2026.102264",
+      "title": "N6-methyladenosine modification in the CP transcript of a plant DNA virus accelerates its decay to restrict viral accumulation in wheat",
+      "authors": "Fuan Pan, Peng Wang, Linhao Ge, Fangfang Li, Zhihong Guo, Xian-Bing Wang, Songbai Zhang, Yan Liu, Xueping Zhou",
+      "journal": "Plant Communications",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1016/j.xplc.2026.102264",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-25T00:23:01.029776+00:00"
     },
     {
       "doi": "10.1016/j.xplc.2026.102254",
@@ -12155,177 +12172,6 @@
       ],
       "link": "https://doi.org/10.1038/s41522-026-01160-y",
       "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s44161-026-00880-w",
-      "title": "Cardiac proteomic and phosphoproteomic profiling defines clinically relevant molecular subgroups in human heart failure",
-      "authors": "Omar Hamed, Cristine J. Reitz, Uros Kuzmanov, Shreya Gramolini, Mostin Hu, Jillian Halpern, Filio Billia, Anthony O. Gramolini",
-      "journal": "Nature Cardiovascular Research",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s44161-026-00880-w",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s44161-026-00875-7",
-      "title": "A failing heart is a failing heart — until proteomics looks beyond etiology",
-      "authors": "Alicia Lundby",
-      "journal": "Nature Cardiovascular Research",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s44161-026-00875-7",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-72489-9",
-      "title": "A unified framework for the systematic detection of non-canonical proteins in standard proteomics workflows using a Ribo-seq informed transcriptomic language model",
-      "authors": "Nicolas Provencher, Sébastien Leblanc, Jean-François Jacques, Xavier Roucou",
-      "journal": "Scientific Reports",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-72489-9",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-71930-3",
-      "title": "Fecal microbiome comparisons between feral and domestic horses reveal differences in diversity, composition, and environmental drivers",
-      "authors": "Connie A. Rojas, Carly Pomeroy, Mary Hartman, Olivia Sobczak, Deb Lee Carson, Elisa Scarsella, Holly H. Ganz",
-      "journal": "Scientific Reports",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-71930-3",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-71455-9",
-      "title": "Major microbiota transitions across liver disease progression are mediated by key taxa linking host environments and microbial communities",
-      "authors": "Kenta Suzuki, Tomonori Kamiya, Hideki Fujii, Sotaro Takano, Yoshimi Yukawa-Muto, Norifumi Kawada, Shinji Fukuda, Hiroshi Masuya, Naoko Ohtani",
-      "journal": "Scientific Reports",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-71455-9",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-71269-9",
-      "title": "Multi-omic data integration model based on inductive graph learning and cascaded co-attention for cancer classification",
-      "authors": "Yanmei Lin, Yating Zhong, Zhuhong You, Mingzhi Liao, Shaojie Qiao, Yuzhong Peng",
-      "journal": "Scientific Reports",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-71269-9",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-67114-8",
-      "title": "Urine metabolomics reveals key pathways supporting neuronal regeneration and consciousness recovery in disorders of consciousness",
-      "authors": "Long Xu, Qianqian Ge, Hezhen Lu, Chen He, Hao Li, Xiaoli Geng, Xueling Chen, Xiaoyan Liu, Haidan Sun, Zhengguang Guo, Jiameng Sun, Binbin Zhang, Feng Qi, Jianghong He, Wei Sun",
-      "journal": "Scientific Reports",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-67114-8",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41538-026-01169-9",
-      "title": "Psychobiotic food systems: fermentation-derived microbes and metabolites modulating the microbiota–gut–brain axis",
-      "authors": "Djilali Benabdelmoumene, Said Dahmouni, Zineb Bengharbi, Asma Warda Bouhalla, Muhammad Waqar, Wasim S. M. Qadi, Xiaohui Tong, Rongchun Han, Murni Nazira Sarian, Ahmed Mediani, Faidruz Azura Jam, Hamizah Shahirah Hamezah",
-      "journal": "npj Science of Food",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41538-026-01169-9",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-78051-5",
-      "title": "Spatial multi-omics reveals disease-associated oligodendrocytes and metabolic dysregulation in male Parkinson’s disease mouse models",
-      "authors": "Ziting Zhu, Zongtang Xu, Minshan Chen, Liuyan Ding, Du Feng, Fengchu Liang, Hui Shu, Zhongqiang Su, Xingting Huang, Xiaoqin Zhu, Xiaolei Liang, Shuxuan Huang, Pingyi Xu, Wenlong Zhang",
-      "journal": "Nature Communications",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-78051-5",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-77890-6",
-      "title": "Multiplexed deep visual proteomics resolves spatial heterogeneity and rare endocrine states in human pancreatic islets",
-      "authors": "Mariya Mardamshina, Nicolai Dorka, Marvin Thielert, Frida Björklund, Frederic Ballllosera Navarro, Anna Martinez Casals, Ferenc Kovacs, Christophe Avenel, Jocelyn E. Manning Fox, Peter Horvath, Carolina Wählby, Patrick E. MacDonald, Matthias Mann, Emma Lundberg",
-      "journal": "Nature Communications",
-      "published": "2026-09-25",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-77890-6",
-      "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
