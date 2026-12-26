@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T19:56:55.201624+00:00",
+  "checkedAt": "2026-12-26T00:15:02.830007+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -12120,74 +12120,6 @@
         "multiomics"
       ],
       "link": "https://doi.org/10.1038/s41598-026-72999-6",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s43856-026-01793-2",
-      "title": "Plasma multi-omics signatures of the EAT-Lancet diet and associations with health outcomes",
-      "authors": "Jinghui Zhong, Zongyi Wu, Mingming Yu, Yiran Dong, Pan Zhang, Yingjie Xu, Wanqiu Zhang, Wen Sun, Xinfeng Liu, Genpei Luo",
-      "journal": "Communications Medicine",
-      "published": "2026-09-26",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s43856-026-01793-2",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41538-026-01149-z",
-      "title": "Fermented food matrix influences gut microbiota responses in mice",
-      "authors": "Ramya Balasubramanian, Francesca Bietto, Luiza de Paula Dias Moreira, Linda Giblin, Kanishka N. Nilaweera, Paul D. Cotter, John F. Cryan",
-      "journal": "npj Science of Food",
-      "published": "2026-09-26",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41538-026-01149-z",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41538-026-01127-5",
-      "title": "Elucidating flavor formation molecular mechanisms in peanut roasting through multi-omics analysis",
-      "authors": "Fei Xiang, Hui Hu, Caixia Ding, Xiaojie Ma, Haoyu Xu, Yuanrong Jiang, Haiming Shi, Benu Adhikari, Xuebing Xu, Aimin Shi, Qiang Wang",
-      "journal": "npj Science of Food",
-      "published": "2026-09-26",
-      "year": "2026",
-      "tags": [
-        "Multiomics"
-      ],
-      "groups": [
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41538-026-01127-5",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41522-026-01160-y",
-      "title": "The role of gut microbiome in exercise rehabilitation: current status and perspective",
-      "authors": "Dan Zhong, Jiaxin Song, Xiaolan Tong, Michail Spanos, Guoping Li, Dragos Cretoiu, Junjie Xiao, Qiulian Zhou",
-      "journal": "npj Biofilms and Microbiomes",
-      "published": "2026-09-26",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41522-026-01160-y",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
