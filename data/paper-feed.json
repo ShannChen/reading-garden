@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T09:44:51.918441+00:00",
+  "checkedAt": "2026-12-29T21:21:05.993719+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -2415,7 +2415,7 @@
     },
     {
       "doi": "10.1016/j.xplc.2026.102212",
-      "title": "Towards functional metabolomics – utilizing metabolome wide association studies as a route to provide mechanistic insight into the role of metabolites in physiological processes",
+      "title": "Toward functional metabolomics: Utilizing metabolome-wide association studies to gain mechanistic insight into the roles of metabolites in physiological processes",
       "authors": "Mustafa Bulut, Dandan Yang, Takayuki Tohge, Alisdair R. Fernie",
       "journal": "Plant Communications",
       "published": "2026-12",
