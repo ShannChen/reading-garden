@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T23:51:42.721315+00:00",
+  "checkedAt": "2026-12-29T09:44:51.918441+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -11842,126 +11842,6 @@
       ],
       "link": "https://doi.org/10.1038/d41586-026-02958-8",
       "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s42255-026-01629-2",
-      "title": "MRMhub: a scalable data-processing framework for large-scale targeted metabolomics",
-      "authors": "Bo Burla, Guo Shou Teo, Peter Imre Benke, Zinan Lu, Sock Hwee Tan, Shanshan Ji, Jeongah Oh, Pei Yen Lim, Vaitheeswari, Liang Gao, Amaury Cazenave-Gassiot, Kavita Venkataraman, E Shyong Tai, Federico Torta, Markus Rene Wenk, Mark Yan Yee Chan, Hyungwon Choi",
-      "journal": "Nature Metabolism",
-      "published": "2026-09-29",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s42255-026-01629-2",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-73828-6",
-      "title": "Fecal microbiota transplantation enhances gut microbial diversity and metabolic functional potential in a pediatric allo-HCT recipient with steroid-refractory GvHD",
-      "authors": "Edoardo Muratore, Gabriele Conti, Davide Leardini, Marco Fabbrini, Monica Barone, Alice Bernardi, Sara Roggiani, Noemi Giovanetti, Francesca Gottardi, Monica Franzoni, Simone Ambretti, Benedetta Secci, Antonella Marangoni, Francesco Venturelli, Francesco Baccelli, Giovanni Marasco, Cesare Cremon, Giovanni Barbara, Tiziana Lazzarotto, Patrizia Brigidi, Arcangelo Prete, Riccardo Masetti",
-      "journal": "Scientific Reports",
-      "published": "2026-09-29",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-73828-6",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-73612-6",
-      "title": "Combined metabolomics and network pharmacology explore the protective mechanism of bornyl acetate against cognitive impairment in chronic sleep-deprived mice",
-      "authors": "Qing Lv, Meiya Zhang, Ruiling Sun, Shunbo Zhang, Li Ding, Qin Han, Chao Yin, Qiuyun You",
-      "journal": "Scientific Reports",
-      "published": "2026-09-29",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-73612-6",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-73395-w",
-      "title": "From metabolomics to a clinically accessible four-gene surrogate for risk stratification in B-ALL",
-      "authors": "Hongkai Zhu, Qingyang Zhang, Shicong Zhu, Zhitao Wang, Xing Cheng, Hongling Peng, Zhihua Wang",
-      "journal": "Scientific Reports",
-      "published": "2026-09-29",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-73395-w",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-68891-y",
-      "title": "Fecal metabolomic and microbiome profiling reveals lipid metabolic dysregulation in esophageal cancer",
-      "authors": "YuJing Wang, GuiLing Chen, Hao Wang, JiaLi Tu",
-      "journal": "Scientific Reports",
-      "published": "2026-09-29",
-      "year": "2026",
-      "tags": [
-        "Metabolomics",
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-68891-y",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41597-026-08388-5",
-      "title": "A standardized collection of human stool and fermented food microbiomes from the Launch Phase of the Microbiota Vault Initiative",
-      "authors": "Anton Lavrinienko, Vanni Benvenga, Diana Albertos Torres, Youzheng Teo, Jeanne Tamarelle, Margaux M. Crézé, Yuen Yi Li, Christian Hoffmann, Abdifatah Muhummed, Somphou Sayasone, Sengaloun Phonekeo, Phonemany Siengsounthone, Petra Zimmermann, Amma Larbi, Alex Kwarteng, Marcel Houngbédji, Segla Wilfrid Padonou, Chalat Santivarangkna, Dominik Steiger, Manuel Fankhauser, Maria Gloria Dominguez-Bello, Pascale Vonaesch, Adrian Egli, Nicholas A. Bokulich",
-      "journal": "Scientific Data",
-      "published": "2026-09-29",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41597-026-08388-5",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41522-026-01164-8",
-      "title": "Gut microbiota remodeling contributes to nicotine-associated behavioral improvement and restoration of serotonin-related metabolism in CUMS mice",
-      "authors": "Xia Gao, Lei Fan, Guanglin Liu, Yue Li, Yingying Liang, Ruixia Liu, Jie Shi, Hongjuan Wang, Jingbin Zhang, Huan Chen, Hongwei Hou",
-      "journal": "npj Biofilms and Microbiomes",
-      "published": "2026-09-29",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41522-026-01164-8",
-      "matchSource": "Title, abstract and metadata subjects",
       "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
