@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T09:36:25.573288+00:00",
+  "checkedAt": "2026-12-31T20:57:25.732840+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -4327,6 +4327,23 @@
       "firstSeen": "2026-11-11T21:27:39.656749+00:00"
     },
     {
+      "doi": "10.1016/j.medj.2026.101398",
+      "title": "Early-life sugar restriction during the first 1,000 days and adult kidney disease: A natural experiment with phenotypic and metabolomic analyses",
+      "authors": "Xianglian Cai, Xiaolong Liang, Dan Chen, Yiwei Zhang, Ziliang Ye, Yanjun Zhang, Sisi Yang, Xiaoqin Gan, Yu Huang, Yiting Wu, Yuanyuan Zhang, Xianhui Qin",
+      "journal": "Med",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Metabolomics"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.medj.2026.101398",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-31T20:57:25.732840+00:00"
+    },
+    {
       "doi": "10.1016/j.medj.2026.101388",
       "title": "Metabolomic aging clocks: Unraveling disease associations and modifiable risk factors",
       "authors": "Chunnan Li, Frank B. Hu, Liming Liang",
@@ -4650,6 +4667,23 @@
       "link": "https://doi.org/10.1016/j.cmet.2026.10.014",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-11-17T22:29:18.195868+00:00"
+    },
+    {
+      "doi": "10.1016/j.chom.2026.12.006",
+      "title": "Gut microbiota drives pancreatic injury through dendritic cell migration",
+      "authors": "Tianqi Lu, Guanqun Li, Can Zhang, Jiafu Wu, Rui Bai, Yuhua Chen, Yuhang Sui, Yan Luo, Binru Zhang, Yiqin Song, Liwei Liu, Shuo Feng, Zehua Zhong, Zhihan Miao, Yongwei Wang, Hongtao Tan, Hua Chen, Rui Kong, Xuewei Bai, Le Li, Bei Sun",
+      "journal": "Cell Host & Microbe",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Microbiome"
+      ],
+      "groups": [
+        "metabolomics"
+      ],
+      "link": "https://doi.org/10.1016/j.chom.2026.12.006",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-31T20:57:25.732840+00:00"
     },
     {
       "doi": "10.1016/j.chom.2026.11.015",
