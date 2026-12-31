@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T20:49:09.683481+00:00",
+  "checkedAt": "2026-12-31T09:36:25.573288+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -4257,6 +4257,23 @@
       "link": "https://doi.org/10.1016/j.omta.2026.201914",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-12-04T08:39:19.227752+00:00"
+    },
+    {
+      "doi": "10.1016/j.molp.2026.09.005",
+      "title": "OASIS, a self-evolving AI scientist that integrates omics data and literature knowledge for plant stress research",
+      "authors": "Yang Han, Hua Wei, Xianmeng Wang, Yilin Li, Zhipeng Zhang, Bingzhu Liu, Shuwen Wen, Nan Pan, Huiying He, Qian Qian, Lianguang Shang",
+      "journal": "Molecular Plant",
+      "published": "2026-12",
+      "year": "2026",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1016/j.molp.2026.09.005",
+      "matchSource": "Title and available metadata subjects",
+      "firstSeen": "2026-12-31T09:36:25.573288+00:00"
     },
     {
       "doi": "10.1016/j.molcel.2026.11.024",
@@ -11303,91 +11320,6 @@
       "link": "https://doi.org/10.1038/s41467-026-78523-8",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-15T23:06:44.396695+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-74063-9",
-      "title": "Serum metabolomic signatures associated with growth hormone replacement therapy in children with postoperative craniopharyngioma",
-      "authors": "Rong Xu, Hanze Du, Liyuan Zhang, Shuaihua Song, Shi Chen, Lian Duan, Huijuan Zhu, Hui Pan",
-      "journal": "Scientific Reports",
-      "published": "2026-10-01",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-74063-9",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-72851-x",
-      "title": "Characterization of the gut microbiota in older adults with vascular stiffness",
-      "authors": "Pan-Yue Wang, Yi-Fan Lu",
-      "journal": "Scientific Reports",
-      "published": "2026-10-01",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-72851-x",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-78166-9",
-      "title": "Genome mining of the tumor microbiome reveals biosynthetic diversity and potential pathology-modulating metabolites",
-      "authors": "Conor Pulliam, Mingming Xu, Katherine Holandez-Lopez, Dan Xue, Zhuo Shang, Gourab Gupta, Olivia E. Dioli, Hanyu Xiao, Leilei Gou, Chenggang Wu, Jennifer S. Brodbelt, Erxi Wu, Xuefeng Peng, Hexin Chen, Jie Li",
-      "journal": "Nature Communications",
-      "published": "2026-10-01",
-      "year": "2026",
-      "tags": [
-        "Microbiome"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-78166-9",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41467-026-78024-8",
-      "title": "Untargeted screening of drug-like compounds using high-throughput metabolomics uncovers inhibitors of key biological pathways",
-      "authors": "Nikita Sarvin, Ron Kantorovich, Samrat Chakraborty, Shiri Procaccia, Yarden Lev, Boris Sarvin, Avi Rutenberg, Mariam Fokra, Shenhav Shemer, Tomer Shlomi",
-      "journal": "Nature Communications",
-      "published": "2026-10-01",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1038/s41467-026-78024-8",
-      "matchSource": "Title and available metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1021/acs.est.6c11745",
-      "title": "Metabolite-Associated Inflammation during Combined Exposure to Cooking Oil Fumes and Atopic Dermatitis: A Multi-Organ Spatial Metabolomics Study",
-      "authors": "Bailiang Liu, Chihang Zhang, Xiyuan Zhang, Jiajing Li, Jinzhuo Zhao, Lidia Morawska, Lina Wang",
-      "journal": "Environmental Science & Technology",
-      "published": "2026-10-01",
-      "year": "2026",
-      "tags": [
-        "Metabolomics"
-      ],
-      "groups": [
-        "metabolomics"
-      ],
-      "link": "https://doi.org/10.1021/acs.est.6c11745",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
 }
