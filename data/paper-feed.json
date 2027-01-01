@@ -1,12 +1,46 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T09:55:37.274378+00:00",
+  "checkedAt": "2027-01-01T21:23:07.328059+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
   "source": "Crossref",
   "windowDays": 90,
   "papers": [
+    {
+      "doi": "10.1126/sciadv.aej2660",
+      "title": "An epitranscriptomic barrier to antigen presentation disrupts coordinated tumor immunity in osteosarcoma",
+      "authors": "Daisy Medina, Deepika Singh, Victoria Mai, Nicolas T. Ryujin, Santosh Timilsina, Jian Yu Huang, Panneerdoss Subbarayalu, Prabhakar Pitta Venkata, Pooja Yadav, Aadil M. Rehan, Suryavathi Viswanadhapalli, Angel Dominguez, Carlos Rivera, Frank Wang, Chris T. Do, Jae-Hoon Ji, Patrick Sung, Yogesh K. Gupta, Jean Jiang, Anne-Marie Langevin, Ratna K. Vadlamudi, Yidong Chen, Jason Yustein, Paolo Casali, Alex M. Jaeger, Spencer R. Rosario, Nu Zhang, Manjeet K. Rao",
+      "journal": "Science Advances",
+      "published": "2027-01-01",
+      "year": "2027",
+      "tags": [
+        "Epitranscriptomics"
+      ],
+      "groups": [
+        "epitranscriptomics"
+      ],
+      "link": "https://doi.org/10.1126/sciadv.aej2660",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2027-01-01T21:23:07.328059+00:00"
+    },
+    {
+      "doi": "10.1126/sciadv.aeb5815",
+      "title": "Multiomics analysis identifies intrinsic Trp53 -driven metastatic breast cancer subtypes",
+      "authors": "Joy M. McDaniel, Rhiannon L. Morrissey, Gilda P. Chau, Xiaoping Su, Zach Von Ruff, Anil Korkut, Vidhi Chandra, Lei Huo, Adel K. El-Naggar, Guillermina Lozano",
+      "journal": "Science Advances",
+      "published": "2027-01-01",
+      "year": "2027",
+      "tags": [
+        "Multiomics"
+      ],
+      "groups": [
+        "multiomics"
+      ],
+      "link": "https://doi.org/10.1126/sciadv.aeb5815",
+      "matchSource": "Title, abstract and metadata subjects",
+      "firstSeen": "2027-01-01T21:23:07.328059+00:00"
+    },
     {
       "doi": "10.1016/j.isci.2026.118671",
       "title": "Plasma proteomic changes in a randomized trial of Akkermansia and Bacteroides probiotics in obesity",
