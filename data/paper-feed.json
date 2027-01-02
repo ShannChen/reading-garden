@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T21:23:07.328059+00:00",
+  "checkedAt": "2027-01-02T09:20:38.695439+00:00",
   "lastCompleteCheck": "2026-10-05T05:57:24.148531+00:00",
   "partial": true,
   "failedQueries": 3,
@@ -11539,42 +11539,6 @@
       "link": "https://doi.org/10.1038/s41598-026-72591-y",
       "matchSource": "Title and available metadata subjects",
       "firstSeen": "2026-10-05T06:04:47.799429+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-73464-0",
-      "title": "Functional microbiome shifts are associated with neuroinflammatory outcomes under dietary interventions in multiple sclerosis",
-      "authors": "Friederike Gutmann, Lina Samira Bahr, Ulrike Brüning, Víctor Hugo Jarquín-Díaz, Lajos Markó, Martin Weygandt, Rebekka Rust, Judith Bellmann-Strobl, Friedemann Paul, Sofia Kirke Forslund-Startceva, Jennifer A. Kirwan",
-      "journal": "Scientific Reports",
-      "published": "2026-10-03",
-      "year": "2026",
-      "tags": [
-        "Microbiome",
-        "Multiomics"
-      ],
-      "groups": [
-        "metabolomics",
-        "multiomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-73464-0",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
-    },
-    {
-      "doi": "10.1038/s41598-026-70933-4",
-      "title": "Proteomic analysis of Toxoplasma gondii-associated paediatric anterior uveitis granulomas in rural areas of Egypt: insights into host-parasite proteomic crosstalk",
-      "authors": "Mona El-Sherbini, Amany A. Abdelaal, Khaled G. Abu Eleinen, Marwa A. El-Dardiry, Ahmed H. Nadar, Sameh Magdeldin, Iman R. Abdel-Shafi, Ahmed T. S. Saif, Nabila Sabar, Nada A. Youssef, Shimaa Saad El-Din, Hanaa S. Sallam, Mostafa Mahmoud Elnakib, Islam Abdallah Mohalhal Soliman, Magda S. A. Abdeltawab",
-      "journal": "Scientific Reports",
-      "published": "2026-10-03",
-      "year": "2026",
-      "tags": [
-        "Proteomics"
-      ],
-      "groups": [
-        "proteomics"
-      ],
-      "link": "https://doi.org/10.1038/s41598-026-70933-4",
-      "matchSource": "Title, abstract and metadata subjects",
-      "firstSeen": "2026-10-05T05:54:49.731087+00:00"
     }
   ]
 }
